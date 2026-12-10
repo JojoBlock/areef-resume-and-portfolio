@@ -4,315 +4,429 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<meta name="description" content="Areef — AI Video Creator · AI Coding. Portfolio and resume: AI presenter videos, UGC and brand videos, commercial ad films, reels and social media creatives. Available for on-site work in Ahmedabad." />
+<meta name="description" content="Areef — AI Video Creator, UGC & Commercial Ad Specialist, AI Coding. 3+ years creating AI presenter series, brand reels, ad films, and web tools. Available on-site in Ahmedabad." />
 <link rel="icon" href="data:," />
-<title>Areef — AI Video Creator | Resume &amp; Portfolio</title>
+<title>Areef — AI Video Creator | Portfolio &amp; Resume</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 <style>
   :root{
-    --bg:#f5f6f8; --surface:#ffffff; --surface-2:#eceff4; --ink:#0e1a2b; --muted:#54657c;
-    --navy:#0b2447; --navy-2:#12325e; --gold:#b8860b; --gold-bright:#d9a441; --gold-soft:#f3e7cd;
-    --line:#d9dfe8; --chip:#eef2f7; --shadow:0 18px 44px rgba(11,36,71,.13);
+    --bg:#f4f6f9; --surface:#ffffff; --surface-2:#eef2f7; --ink:#0d192b; --muted:#4d5f77;
+    --navy:#0b2447; --navy-2:#143666; --gold:#b47d09; --gold-bright:#dfa942; --gold-soft:#fbf2dc;
+    --line:#dce2ec; --chip:#eef2f7; --shadow:0 10px 30px rgba(11,36,71,.07);
+    --shadow-hover:0 18px 42px rgba(11,36,71,.13);
     --radius:18px;
   }
+  html[data-theme="dark"]{
+    --bg:#07101e; --surface:#0e1c32; --surface-2:#152844; --ink:#eef3fa; --muted:#9fb2ca;
+    --navy:#0b2447; --navy-2:#183a69; --gold:#dfa942; --gold-bright:#f0c36d; --gold-soft:#261f10;
+    --line:#1f334f; --chip:#162943; --shadow:0 14px 34px rgba(0,0,0,.38);
+    --shadow-hover:0 22px 48px rgba(0,0,0,.55);
+  }
   @media (prefers-color-scheme: dark){
-    :root{
-      --bg:#081120; --surface:#0e1d33; --surface-2:#13263f; --ink:#edf2f9; --muted:#9db0c7;
-      --navy:#0b2447; --navy-2:#16345f; --gold:#d9a441; --gold-bright:#eec26a; --gold-soft:#2a2110;
-      --line:#22344f; --chip:#16293f; --shadow:0 18px 44px rgba(0,0,0,.45);
+    html:not([data-theme="light"]){
+      --bg:#07101e; --surface:#0e1c32; --surface-2:#152844; --ink:#eef3fa; --muted:#9fb2ca;
+      --navy:#0b2447; --navy-2:#183a69; --gold:#dfa942; --gold-bright:#f0c36d; --gold-soft:#261f10;
+      --line:#1f334f; --chip:#162943; --shadow:0 14px 34px rgba(0,0,0,.38);
+      --shadow-hover:0 22px 48px rgba(0,0,0,.55);
     }
   }
+
   *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
+  html{scroll-behavior:smooth; overflow-x:clip}
   @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
   body{
     margin:0; background:var(--bg); color:var(--ink);
     font-family:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
-    line-height:1.6; font-size:16px;
+    line-height:1.62; font-size:15.5px; overflow-x:clip;
+    -webkit-font-smoothing:antialiased;
     padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
   }
   img{max-width:100%; display:block}
-  a{color:var(--navy-2)}
-  @media (prefers-color-scheme: dark){ a{color:var(--gold-bright)} }
+  a{color:var(--navy-2); transition:color .18s ease}
+  html[data-theme="dark"] a{color:var(--gold-bright)}
+  @media (prefers-color-scheme: dark){ html:not([data-theme="light"]) a{color:var(--gold-bright)} }
   h1,h2,h3{font-family:"Playfair Display",Georgia,serif; line-height:1.15; margin:0}
-  .wrap{max-width:1120px; margin:0 auto; padding:0 20px}
+  .wrap{max-width:1140px; margin:0 auto; padding:0 22px}
 
   /* ---------- top nav ---------- */
   .topnav{
-    position:sticky; top:0; z-index:50; backdrop-filter:blur(10px);
-    background:color-mix(in srgb, var(--bg) 86%, transparent);
+    position:sticky; top:0; z-index:60; backdrop-filter:blur(14px);
+    background:color-mix(in srgb, var(--bg) 88%, transparent);
     border-bottom:1px solid var(--line);
   }
-  .topnav-in{display:flex; align-items:center; justify-content:space-between; gap:12px; min-height:58px}
-  .brand{font-weight:800; letter-spacing:.02em; font-size:1rem; color:var(--ink); text-decoration:none; white-space:nowrap}
-  .brand span{color:var(--gold)}
-  .navlinks{display:flex; gap:4px; flex-wrap:wrap; justify-content:flex-end}
+  .topnav-in{display:flex; align-items:center; justify-content:space-between; gap:10px; min-height:60px}
+  .brand{font-weight:800; letter-spacing:.01em; font-size:1rem; color:var(--ink); text-decoration:none; white-space:nowrap; display:inline-flex; align-items:center; gap:8px}
+  .brand-dot{width:9px; height:9px; border-radius:50%; background:var(--gold-bright)}
+  .brand span{color:var(--gold); font-weight:700}
+  .nav-right{display:flex; align-items:center; gap:6px}
+  .navlinks{display:flex; gap:4px; align-items:center}
   .navlinks a{
-    color:var(--ink); text-decoration:none; font-weight:600; font-size:.92rem;
-    padding:10px 12px; min-height:40px; display:inline-flex; align-items:center; border-radius:10px;
+    color:var(--ink); text-decoration:none; font-weight:600; font-size:.9rem;
+    padding:8px 13px; min-height:40px; display:inline-flex; align-items:center;
+    border-radius:10px; transition:background .18s ease, color .18s ease;
   }
-  .navlinks a:hover{background:var(--chip)}
+  .navlinks a:hover, .navlinks a.active{background:var(--chip); color:var(--navy)}
+  html[data-theme="dark"] .navlinks a:hover, html[data-theme="dark"] .navlinks a.active{color:var(--gold-bright)}
+  @media (prefers-color-scheme: dark){ html:not([data-theme="light"]) .navlinks a:hover, html:not([data-theme="light"]) .navlinks a.active{color:var(--gold-bright)} }
+  .theme-btn{
+    width:40px; height:40px; border-radius:10px; border:1px solid var(--line); background:var(--surface);
+    color:var(--ink); display:inline-flex; align-items:center; justify-content:center; cursor:pointer;
+    flex:none; transition:background .18s ease;
+  }
+  .theme-btn:hover{background:var(--chip)}
+  .theme-btn svg{width:17px; height:17px}
 
   /* ---------- hero ---------- */
-  .hero{background:linear-gradient(160deg, #07162b 0%, var(--navy) 55%, var(--navy-2) 100%); color:#f2f6fc; position:relative; overflow:hidden}
-  .hero::after{content:""; position:absolute; inset:auto -10% -55% auto; width:560px; height:560px; border-radius:50%;
-    background:radial-gradient(circle, rgba(217,164,65,.32), rgba(217,164,65,0) 65%); pointer-events:none}
-  .hero-in{display:grid; grid-template-columns:1.25fr .85fr; gap:44px; padding:56px 0 64px; position:relative; z-index:1}
-  .avail{display:inline-flex; align-items:center; gap:9px; background:rgba(255,255,255,.1); border:1px solid rgba(238,194,106,.55);
-    color:#ffe9b8; font-weight:700; font-size:.86rem; padding:8px 14px; border-radius:999px; margin-bottom:20px}
-  .avail .dot{width:9px; height:9px; border-radius:50%; background:#4ade80; box-shadow:0 0 0 4px rgba(74,222,128,.25)}
-  .hero h1{font-size:clamp(2.5rem,6vw,4rem); font-weight:800; color:#fff}
+  .hero{
+    background:linear-gradient(150deg, #051122 0%, var(--navy) 55%, var(--navy-2) 100%);
+    color:#f2f6fc; position:relative; overflow:hidden;
+  }
+  .hero::before{
+    content:""; position:absolute; inset:-20% auto auto -10%; width:420px; height:420px; border-radius:50%;
+    background:radial-gradient(circle, rgba(223,169,66,.12), transparent 70%); pointer-events:none;
+  }
+  .hero::after{
+    content:""; position:absolute; inset:auto -8% -50% auto; width:560px; height:560px; border-radius:50%;
+    background:radial-gradient(circle, rgba(223,169,66,.26), transparent 65%); pointer-events:none;
+  }
+  .hero-in{display:grid; grid-template-columns:1.3fr .8fr; gap:44px; padding:54px 0 60px; position:relative; z-index:1; align-items:center}
+  .avail{
+    display:inline-flex; align-items:center; gap:9px; background:rgba(255,255,255,.09);
+    border:1px solid rgba(240,195,109,.48); color:#ffe9b8; font-weight:700; font-size:.82rem;
+    padding:7px 14px; border-radius:999px; margin-bottom:16px; max-width:100%;
+  }
+  .avail .dot{width:8px; height:8px; border-radius:50%; background:#4ade80; box-shadow:0 0 0 4px rgba(74,222,128,.24); flex:none}
+  .hero h1{font-size:clamp(2.3rem,5.4vw,3.7rem); font-weight:800; color:#fff; letter-spacing:-.015em}
   .hero h1 em{font-style:normal; color:var(--gold-bright)}
-  .role{font-size:clamp(1.08rem,2.4vw,1.35rem); font-weight:700; color:#dbe7f7; margin:12px 0 4px}
-  .hero p.lede{color:#c3d3e8; max-width:56ch; margin:10px 0 0; font-size:1.02rem}
-  .hero-cta{display:flex; flex-wrap:wrap; gap:12px; margin-top:28px}
-  .btn{display:inline-flex; align-items:center; gap:9px; min-height:48px; padding:12px 22px; border-radius:12px;
-    font-weight:800; font-size:.98rem; text-decoration:none; border:1px solid transparent; cursor:pointer}
-  .btn svg{width:19px; height:19px; flex:none}
-  .btn-gold{background:var(--gold-bright); color:#231a04}
-  .btn-gold:hover{background:#f3cd7d}
-  .btn-ghost{background:rgba(255,255,255,.08); color:#fff; border-color:rgba(255,255,255,.35)}
-  .btn-ghost:hover{background:rgba(255,255,255,.16)}
+  .role{font-size:clamp(1.04rem,2.1vw,1.28rem); font-weight:700; color:#dce7f7; margin:10px 0 0}
+  .hero p.lede{color:#c4d4ea; max-width:56ch; margin:12px 0 0; font-size:1rem}
+  .hero-proof{display:flex; flex-wrap:wrap; gap:8px; margin-top:18px}
+  .proof-pill{
+    background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.16);
+    color:#eef4fc; font-size:.81rem; font-weight:700; padding:5px 12px; border-radius:999px;
+  }
+  .proof-pill b{color:var(--gold-bright)}
+  .hero-cta{display:flex; flex-wrap:wrap; gap:11px; margin-top:24px}
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:46px; padding:11px 20px; border-radius:12px;
+    font-weight:800; font-size:.93rem; text-decoration:none; border:1px solid transparent; cursor:pointer;
+    transition:transform .16s ease, background .18s ease, border-color .18s ease;
+  }
+  .btn:hover{transform:translateY(-1px)}
+  .btn svg{width:18px; height:18px; flex:none}
+  .btn-gold{background:var(--gold-bright); color:#1e1502}
+  .btn-gold:hover{background:#f5cf82}
+  .btn-outline-light{background:rgba(255,255,255,.11); color:#fff; border-color:rgba(255,255,255,.38)}
+  .btn-outline-light:hover{background:rgba(255,255,255,.19)}
+  .btn-ghost{background:transparent; color:#e5eef9; border-color:rgba(255,255,255,.24)}
+  .btn-ghost:hover{background:rgba(255,255,255,.1)}
   .btn-navy{background:var(--navy); color:#fff}
-  @media (prefers-color-scheme: dark){ .btn-navy{background:var(--gold-bright); color:#231a04} }
-  .hero-meta{display:flex; flex-wrap:wrap; gap:8px 22px; margin-top:26px; color:#aebfd8; font-size:.92rem; font-weight:600}
+  .btn-navy:hover{background:var(--navy-2)}
+  html[data-theme="dark"] .btn-navy{background:var(--gold-bright); color:#1e1502}
+  @media (prefers-color-scheme: dark){ html:not([data-theme="light"]) .btn-navy{background:var(--gold-bright); color:#1e1502} }
+  .hero-meta{display:flex; flex-wrap:wrap; gap:10px 20px; margin-top:22px; color:#b4c6de; font-size:.87rem; font-weight:600}
   .hero-meta span{display:inline-flex; align-items:center; gap:7px}
-  .hero-meta svg{width:16px; height:16px; color:var(--gold-bright)}
-  .photo-card{position:relative; align-self:start}
-  .photo-frame{border-radius:22px; overflow:hidden; border:3px solid rgba(238,194,106,.75); box-shadow:0 26px 60px rgba(0,0,0,.4)}
-  .photo-frame img{width:100%; aspect-ratio:4/5; object-fit:cover; object-position:center top; background:#d9d9d9}
-  .photo-tag{position:absolute; left:14px; right:14px; bottom:14px; background:rgba(8,17,32,.88); color:#eef3fa;
-    border-radius:14px; padding:12px 16px; display:flex; justify-content:space-between; align-items:center; gap:10px}
-  .photo-tag b{display:block; font-size:.98rem}
-  .photo-tag small{color:#aebfd8; font-weight:600}
-  .photo-tag .tag-r{text-align:right; color:var(--gold-bright); font-weight:800; font-size:.85rem; line-height:1.35}
+  .hero-meta svg{width:15px; height:15px; color:var(--gold-bright); flex:none}
+  .photo-card{position:relative; align-self:center}
+  .photo-frame{border-radius:22px; overflow:hidden; border:3px solid rgba(240,195,109,.78); box-shadow:0 24px 56px rgba(0,0,0,.42)}
+  .photo-frame img{width:100%; aspect-ratio:4/5; object-fit:cover; object-position:center top; background:#1c2d47}
+  .photo-tag{
+    position:absolute; left:14px; right:14px; bottom:14px; background:rgba(7,16,30,.9); backdrop-filter:blur(8px);
+    color:#eef3fa; border-radius:14px; padding:12px 16px; display:flex; justify-content:space-between;
+    align-items:center; gap:10px; border:1px solid rgba(255,255,255,.12);
+  }
+  .photo-tag b{display:block; font-size:.96rem}
+  .photo-tag small{color:#aebfd8; font-weight:600; font-size:.81rem}
+  .photo-tag .tag-r{text-align:right; color:var(--gold-bright); font-weight:800; font-size:.83rem; line-height:1.3}
 
-  /* ---------- stats ---------- */
+  /* ---------- recruiter quick-glance strip ---------- */
   .stats{background:var(--surface); border-bottom:1px solid var(--line)}
-  .stats-in{display:grid; grid-template-columns:repeat(4,1fr); gap:0}
-  .stat{padding:24px 18px; text-align:center; border-left:1px solid var(--line)}
+  .stats-in{display:grid; grid-template-columns:repeat(4,1fr)}
+  .stat{padding:20px 14px; text-align:center; border-left:1px solid var(--line)}
   .stat:first-child{border-left:none}
-  .stat b{display:block; font-family:"Playfair Display",serif; font-size:1.9rem; color:var(--navy)}
-  @media (prefers-color-scheme: dark){ .stat b{color:var(--gold-bright)} }
-  .stat span{color:var(--muted); font-size:.86rem; font-weight:700}
+  .stat b{display:block; font-family:"Playfair Display",serif; font-size:1.8rem; color:var(--navy); line-height:1.1}
+  html[data-theme="dark"] .stat b{color:var(--gold-bright)}
+  @media (prefers-color-scheme: dark){ html:not([data-theme="light"]) .stat b{color:var(--gold-bright)} }
+  .stat span{color:var(--muted); font-size:.83rem; font-weight:700; display:block; margin-top:4px}
 
   /* ---------- sections ---------- */
-  section{padding:64px 0 8px}
-  section[id], #contact{scroll-margin-top:74px}
-  .sec-head{max-width:720px; margin-bottom:30px}
-  .sec-head h2{font-size:clamp(1.8rem,4vw,2.5rem); font-weight:700}
-  .sec-head p{color:var(--muted); margin:10px 0 0; font-size:1.02rem}
-  .gold-rule{width:64px; height:4px; border-radius:4px; background:var(--gold-bright); margin-bottom:16px}
+  section{padding:58px 0 8px}
+  section[id], #contact{scroll-margin-top:76px}
+  .sec-head{max-width:740px; margin-bottom:26px}
+  .sec-head-row{display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:16px; margin-bottom:26px}
+  .sec-head-row .sec-head{margin-bottom:0}
+  .sec-kicker{font-size:.76rem; font-weight:800; letter-spacing:.1em; text-transform:uppercase; color:var(--gold); margin-bottom:6px; display:block}
+  .sec-head h2{font-size:clamp(1.7rem,3.8vw,2.4rem); font-weight:700}
+  .sec-head p{color:var(--muted); margin:9px 0 0; font-size:.97rem}
 
   /* services */
   .svc-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
-  .svc{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:24px 22px}
-  .svc .ic{width:48px; height:48px; border-radius:13px; background:var(--gold-soft); display:flex; align-items:center; justify-content:center; margin-bottom:14px}
-  .svc .ic svg{width:25px; height:25px; color:var(--gold)}
-  @media (prefers-color-scheme: dark){ .svc .ic svg{color:var(--gold-bright)} }
-  .svc h3{font-size:1.18rem; margin-bottom:6px}
-  .svc p{color:var(--muted); margin:0; font-size:.95rem}
-  .svc-visual{display:grid; grid-template-columns:1.15fr .85fr; gap:18px; margin-top:18px}
-  .svc-visual figure{margin:0; border-radius:var(--radius); overflow:hidden; position:relative; border:1px solid var(--line)}
-  .svc-visual img{width:100%; height:100%; object-fit:cover; aspect-ratio:16/9.4}
-  .svc-visual figcaption{position:absolute; left:0; right:0; bottom:0; padding:26px 18px 12px; color:#fff; font-weight:700; font-size:.92rem;
-    background:linear-gradient(transparent, rgba(5,12,24,.82))}
+  .svc{
+    background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:22px;
+    box-shadow:var(--shadow); display:flex; flex-direction:column; transition:transform .2s ease, box-shadow .2s ease;
+  }
+  .svc:hover{transform:translateY(-3px); box-shadow:var(--shadow-hover)}
+  .svc-top{display:flex; align-items:center; gap:12px; margin-bottom:12px}
+  .svc .ic{width:44px; height:44px; border-radius:12px; background:var(--gold-soft); display:flex; align-items:center; justify-content:center; flex:none}
+  .svc .ic svg{width:22px; height:22px; color:var(--gold)}
+  .svc h3{font-size:1.12rem}
+  .svc p{color:var(--muted); margin:0 0 12px; font-size:.92rem}
+  .svc-tags{margin-top:auto; display:flex; flex-wrap:wrap; gap:6px; padding-top:10px; border-top:1px solid var(--line)}
+  .svc-tag{font-size:.76rem; font-weight:700; color:var(--ink); background:var(--chip); padding:3px 9px; border-radius:999px}
 
   /* portfolio */
-  .filters{display:flex; flex-wrap:wrap; gap:10px; margin-bottom:24px}
-  .fbtn{min-height:44px; padding:10px 20px; border-radius:999px; border:1px solid var(--line); background:var(--surface);
-    color:var(--ink); font-family:inherit; font-weight:700; font-size:.92rem; cursor:pointer}
+  .filters{display:flex; flex-wrap:wrap; gap:9px; margin-bottom:22px}
+  .fbtn{
+    min-height:42px; padding:9px 17px; border-radius:999px; border:1px solid var(--line); background:var(--surface);
+    color:var(--ink); font-family:inherit; font-weight:700; font-size:.88rem; cursor:pointer;
+    display:inline-flex; align-items:center; gap:7px; flex:0 0 auto; transition:all .18s ease;
+  }
+  .fbtn:hover{background:var(--chip)}
+  .fbtn .cnt{font-size:.76rem; opacity:.75; font-weight:800}
   .fbtn[aria-pressed="true"]{background:var(--navy); color:#fff; border-color:var(--navy)}
-  @media (prefers-color-scheme: dark){ .fbtn[aria-pressed="true"]{background:var(--gold-bright); color:#231a04; border-color:var(--gold-bright)} }
+  html[data-theme="dark"] .fbtn[aria-pressed="true"]{background:var(--gold-bright); color:#1e1502; border-color:var(--gold-bright)}
+  @media (prefers-color-scheme: dark){ html:not([data-theme="light"]) .fbtn[aria-pressed="true"]{background:var(--gold-bright); color:#1e1502; border-color:var(--gold-bright)} }
+
   .work-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:20px}
-  /* Cards display in DOM order: Rajni Garments, my personal ad films, current work
-     (Repz, Maya, Ironhills), then my sites, then D&D Images and Crypto Team Avatars */
-  /* the JoJo's Blocks cover is the 1200×630 Pinterest cover — shown at its own ratio, not cropped */
   .work-grid .work-jojo img{aspect-ratio:40/21; object-fit:cover}
-  .work{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; display:flex; flex-direction:column}
-  .work img{width:100%; aspect-ratio:16/9; object-fit:cover}
-  .work-body{padding:22px 22px 24px; display:flex; flex-direction:column; gap:8px; flex:1}
-  .work .kicker{font-size:.78rem; font-weight:800; letter-spacing:.09em; text-transform:uppercase; color:var(--gold)}
-  .work h3{font-size:1.35rem}
-  .work p{color:var(--muted); margin:0; font-size:.96rem}
+  .work{
+    background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden;
+    display:flex; flex-direction:column; box-shadow:var(--shadow); transition:transform .2s ease, box-shadow .2s ease;
+    animation:fadeCard .28s ease both; min-width:0;
+  }
+  @keyframes fadeCard{from{opacity:0; transform:translateY(8px)} to{opacity:1; transform:none}}
+  .work:hover{transform:translateY(-3px); box-shadow:var(--shadow-hover)}
+  .work img{width:100%; aspect-ratio:16/9; object-fit:cover; background:var(--surface-2)}
+  .work-body{padding:22px; display:flex; flex-direction:column; gap:8px; flex:1}
+  .work-head{display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px}
+  .work .kicker{font-size:.75rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; color:var(--gold)}
+  .work-badge{font-size:.74rem; font-weight:800; padding:3px 10px; border-radius:999px; background:var(--gold-soft); color:var(--gold)}
+  .work h3{font-size:1.26rem}
+  .work p{color:var(--muted); margin:0; font-size:.93rem}
   .work .result{margin-top:auto; padding-top:12px; display:flex; flex-wrap:wrap; gap:8px}
-  .pill{background:var(--chip); border-radius:999px; padding:5px 12px; font-size:.82rem; font-weight:700; color:var(--ink)}
+  .pill{background:var(--chip); border-radius:999px; padding:5px 11px; font-size:.79rem; font-weight:700; color:var(--ink)}
   .pill b{color:var(--navy)}
-  @media (prefers-color-scheme: dark){ .pill b{color:var(--gold-bright)} }
-  .work a.ext{font-weight:800; text-decoration:none; display:inline-flex; align-items:center; gap:6px; margin-top:4px}
-  .work a.ext svg{width:16px; height:16px}
-  /* a half-width card left alone at the end of a filtered view takes the full row */
+  html[data-theme="dark"] .pill b{color:var(--gold-bright)}
+  @media (prefers-color-scheme: dark){ html:not([data-theme="light"]) .pill b{color:var(--gold-bright)} }
+  .work a.ext{font-weight:800; text-decoration:none; display:inline-flex; align-items:center; gap:6px; margin-top:8px; font-size:.91rem}
+  .work a.ext:hover{text-decoration:underline}
+  .work a.ext svg{width:15px; height:15px; flex:none}
   .work-span{grid-column:1 / -1}
-
-  /* rajni reel players — native video, plays right on this page */
   .work-wide{grid-column:1 / -1}
-  .reel-grid{display:grid; grid-template-columns:repeat(2, minmax(0,340px)); gap:20px; justify-content:center; margin-top:16px}
-  .embed-wrap{display:flex; flex-direction:column; gap:9px}
-  .embed-card{position:relative; aspect-ratio:9/16; background:#000; border:1px solid var(--line); border-radius:14px; overflow:hidden}
-  .embed-card video{position:absolute; inset:0; width:100%; height:100%; display:block; object-fit:contain; background:#000}
-  .embed-link{font-weight:700; font-size:.9rem; text-align:center; text-decoration:none; display:inline-flex; align-items:center; justify-content:center; gap:6px; min-height:32px}
-  .embed-link svg{width:15px; height:15px; flex:none}
-  @media (max-width:560px){ .reel-grid{grid-template-columns:minmax(0,340px)} }
 
-  /* three personal ad films side by side in one card */
-  .reel-grid-3{grid-template-columns:repeat(3, minmax(0,340px))}
-  .embed-cap{font-weight:800; font-size:.95rem; text-align:center; line-height:1.35}
+  /* video players */
+  .reel-grid{display:grid; grid-template-columns:repeat(2, minmax(0,320px)); gap:20px; justify-content:center; margin-top:14px}
+  .embed-wrap{display:flex; flex-direction:column; gap:8px; width:100%; max-width:320px; margin:0 auto}
+  .embed-card{position:relative; aspect-ratio:9/16; background:#09111d; border:1px solid var(--line); border-radius:14px; overflow:hidden}
+  .embed-card video{position:absolute; inset:0; width:100%; height:100%; display:block; object-fit:contain; background:#09111d}
+  .embed-link{font-weight:700; font-size:.88rem; text-align:center; text-decoration:none; display:inline-flex; align-items:center; justify-content:center; gap:6px; min-height:36px}
+  .embed-link svg{width:14px; height:14px; flex:none}
+
+  .reel-grid-3{grid-template-columns:repeat(3, minmax(0,300px))}
+  .embed-cap{font-weight:800; font-size:.91rem; text-align:center; line-height:1.35}
   @media (max-width:1020px){
-    .reel-grid-3{grid-template-columns:repeat(2, minmax(0,340px))}
-    .reel-grid-3 .embed-wrap:last-child{grid-column:1 / -1; width:min(340px,100%); margin:0 auto}
+    .reel-grid-3{grid-template-columns:repeat(2, minmax(0,300px))}
+    .reel-grid-3 .embed-wrap:last-child{grid-column:1 / -1}
   }
-  @media (max-width:560px){
-    .reel-grid-3{grid-template-columns:minmax(0,340px)}
-    .reel-grid-3 .embed-wrap:last-child{grid-column:auto; width:auto; margin:0}
+  @media (max-width:620px){
+    .reel-grid, .reel-grid-3{grid-template-columns:1fr}
+    .reel-grid-3 .embed-wrap:last-child{grid-column:auto}
   }
 
-  /* thumbnail slot for work whose video is not embedded yet */
-  .work-thumb{position:relative; margin-top:16px; border:1px solid var(--line); border-radius:14px; overflow:hidden}
+  /* repz thumbnail */
+  .work-thumb{position:relative; margin-top:12px; border:1px solid var(--line); border-radius:14px; overflow:hidden; background:var(--surface-2)}
   .work-thumb img{width:100%; aspect-ratio:16/9; object-fit:cover}
   .work-thumb .thumb-badge{position:absolute; top:12px; left:12px; background:rgba(8,17,32,.88); color:#ffe9b8;
-    font-weight:800; font-size:.8rem; letter-spacing:.05em; text-transform:uppercase; padding:7px 13px; border-radius:999px;
-    display:inline-flex; align-items:center; gap:8px}
+    font-weight:800; font-size:.75rem; letter-spacing:.05em; text-transform:uppercase; padding:6px 12px; border-radius:999px;
+    display:inline-flex; align-items:center; gap:7px}
   .work-thumb .thumb-badge .dot{width:8px; height:8px; border-radius:50%; background:#4ade80; box-shadow:0 0 0 3px rgba(74,222,128,.25)}
-  .work-thumb figcaption{position:absolute; left:0; right:0; bottom:0; padding:30px 16px 12px; color:#fff; font-weight:700; font-size:.92rem;
-    background:linear-gradient(transparent, rgba(5,12,24,.85))}
+  .work-thumb figcaption{position:absolute; left:0; right:0; bottom:0; padding:26px 16px 12px; color:#fff; font-weight:700; font-size:.87rem;
+    background:linear-gradient(transparent, rgba(5,12,24,.88))}
 
-  /* maya page — growth stats + top-viewed video cards */
-  .hit-head{font-family:"Manrope",sans-serif; font-size:.82rem; font-weight:800; letter-spacing:.09em; text-transform:uppercase; color:var(--gold); margin-top:18px}
-  .hit-grid{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:12px}
-  .hit{border:1px solid var(--line); border-radius:14px; padding:18px; background:var(--surface-2); display:flex; flex-direction:column; gap:6px}
-  .hit .views{font-family:"Playfair Display",serif; font-size:2rem; line-height:1.05; color:var(--navy)}
-  @media (prefers-color-scheme: dark){ .hit .views{color:var(--gold-bright)} }
-  .hit .views small{font-family:"Manrope",sans-serif; font-size:.85rem; font-weight:800; letter-spacing:.06em; text-transform:uppercase; color:var(--muted)}
-  .hit h4{margin:0; font-size:1.05rem; font-weight:800; font-family:"Manrope",sans-serif; line-height:1.35}
-  .hit .meta{color:var(--muted); font-size:.88rem; font-weight:600}
+  /* maya analytics + embeds */
+  .maya-metrics{display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin:10px 0 4px}
+  .maya-stat{background:var(--surface-2); border:1px solid var(--line); border-radius:12px; padding:12px 14px}
+  .maya-stat b{display:block; font-family:"Playfair Display",serif; font-size:1.5rem; color:var(--navy); line-height:1.1}
+  html[data-theme="dark"] .maya-stat b{color:var(--gold-bright)}
+  @media (prefers-color-scheme: dark){ html:not([data-theme="light"]) .maya-stat b{color:var(--gold-bright)} }
+  .maya-stat span{font-size:.79rem; font-weight:700; color:var(--muted)}
+
+  .hit-head{font-family:"Manrope",sans-serif; font-size:.79rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; color:var(--gold); margin-top:14px}
+  .hit-grid{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:8px}
+  .hit{border:1px solid var(--line); border-radius:14px; padding:16px; background:var(--surface-2); display:flex; flex-direction:column; gap:6px; min-width:0}
+  .hit .views{font-family:"Playfair Display",serif; font-size:1.8rem; line-height:1.05; color:var(--navy)}
+  html[data-theme="dark"] .hit .views{color:var(--gold-bright)}
+  @media (prefers-color-scheme: dark){ html:not([data-theme="light"]) .hit .views{color:var(--gold-bright)} }
+  .hit .views small{font-family:"Manrope",sans-serif; font-size:.78rem; font-weight:800; letter-spacing:.06em; text-transform:uppercase; color:var(--muted)}
+  .hit h4{margin:0; font-size:.98rem; font-weight:800; font-family:"Manrope",sans-serif; line-height:1.35}
+  .hit .meta{color:var(--muted); font-size:.83rem; font-weight:600}
   .hit a.ext{margin-top:auto; padding-top:6px}
-  .hit-video{position:relative; aspect-ratio:9/16; max-height:520px; width:100%; background:#000; border-radius:12px; overflow:hidden; margin-bottom:6px}
-  .hit-video iframe{position:absolute; inset:0; width:100%; height:100%; border:0; display:block; background:#000}
-  .hit-video .fb-fallback{position:absolute; left:0; right:0; bottom:0; padding:10px 12px; background:rgba(8,17,32,.88); color:#ffe9b8; font-weight:700; font-size:.84rem; text-align:center}
-  @media (max-width:560px){ .hit-grid{grid-template-columns:1fr} }
+  .hit-video{position:relative; aspect-ratio:9/16; max-height:460px; width:100%; max-width:300px; margin:0 auto 6px; background:#0a1526; border-radius:12px; overflow:hidden}
+  .hit-video iframe{position:absolute; inset:0; width:100%; height:100%; border:0; display:block; background:transparent; z-index:2}
+  .hit-video .fb-note{position:absolute; inset:0; z-index:1; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:18px; text-align:center; color:#b9cbe4; font-size:.82rem; font-weight:600; gap:6px}
 
-  /* ironhills live 3d viewer — the model runs right on this page */
-  .ih3d-wrap{margin-top:18px}
-  .ih3d{position:relative; height:clamp(330px,54vw,540px); border:1px solid var(--line); border-radius:14px; overflow:hidden; background:#bfd4e6}
+  /* ironhills live 3d viewer */
+  .ih3d-wrap{margin-top:14px}
+  .ih3d{position:relative; height:clamp(260px,50vw,480px); border:1px solid var(--line); border-radius:14px; overflow:hidden; background:#bfd4e6}
   .ih3d canvas{display:block; width:100%; height:100%; touch-action:none; cursor:grab}
   .ih3d canvas:active{cursor:grabbing}
   .ih3d-badge{position:absolute; top:12px; left:12px; z-index:5; pointer-events:none; background:rgba(8,17,32,.88); color:#ffe9b8;
-    font-weight:800; font-size:.8rem; letter-spacing:.04em; text-transform:uppercase; padding:7px 13px; border-radius:999px;
-    display:inline-flex; align-items:center; gap:8px}
+    font-weight:800; font-size:.75rem; letter-spacing:.04em; text-transform:uppercase; padding:6px 12px; border-radius:999px;
+    display:inline-flex; align-items:center; gap:7px}
   .ih3d-badge .dot{width:8px; height:8px; border-radius:50%; background:#4ade80; box-shadow:0 0 0 3px rgba(74,222,128,.25)}
   .ih3d-fallback{position:absolute; inset:0; z-index:4; display:none; align-items:center; justify-content:center; text-align:center;
-    padding:24px; background:#dfe9f2; color:#33475e; font-weight:600; font-size:.95rem}
+    padding:20px; background:#dfe9f2; color:#33475e; font-weight:600; font-size:.9rem}
   .ih3d-fallback.show{display:flex}
-  .ih3d-bar{display:flex; flex-wrap:wrap; gap:8px; margin-top:10px}
-  .ih3d-btn{min-height:42px; padding:9px 15px; border-radius:999px; border:1px solid var(--line); background:var(--surface);
-    color:var(--ink); font-family:inherit; font-weight:700; font-size:.88rem; cursor:pointer}
+  .ih3d-bar{display:flex; flex-wrap:wrap; gap:7px; margin-top:10px}
+  .ih3d-btn{min-height:38px; padding:7px 13px; border-radius:999px; border:1px solid var(--line); background:var(--surface);
+    color:var(--ink); font-family:inherit; font-weight:700; font-size:.83rem; cursor:pointer; flex:0 0 auto}
   .ih3d-btn:hover{background:var(--chip)}
   .ih3d-btn[aria-pressed="true"]{background:var(--navy); color:#fff; border-color:var(--navy)}
-  @media (prefers-color-scheme: dark){ .ih3d-btn[aria-pressed="true"]{background:var(--gold-bright); color:#231a04; border-color:var(--gold-bright)} }
-  .ih3d-hint{color:var(--muted); font-size:.86rem; font-weight:600; margin:9px 0 0}
+  html[data-theme="dark"] .ih3d-btn[aria-pressed="true"]{background:var(--gold-bright); color:#1e1502; border-color:var(--gold-bright)}
+  @media (prefers-color-scheme: dark){ html:not([data-theme="light"]) .ih3d-btn[aria-pressed="true"]{background:var(--gold-bright); color:#1e1502; border-color:var(--gold-bright)} }
+  .ih3d-hint{color:var(--muted); font-size:.81rem; font-weight:600; margin:8px 0 0}
 
-  /* ironhills 3d screenshots */
   .shot-row{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:16px}
-  .shot-row figure{margin:0; border:1px solid var(--line); border-radius:14px; overflow:hidden}
+  .shot-row figure{margin:0; border:1px solid var(--line); border-radius:14px; overflow:hidden; background:var(--surface-2)}
   .shot-row img{width:100%; aspect-ratio:1130/900; object-fit:cover}
-  .shot-row figcaption{padding:10px 14px; font-size:.88rem; font-weight:700; color:var(--muted); background:var(--surface)}
-  @media (max-width:560px){ .shot-row{grid-template-columns:1fr} }
-
-  /* native video player */
-  .video-wrap{display:flex; justify-content:center; margin-top:16px}
-  .video-frame{width:min(340px,100%); aspect-ratio:9/16; background:#000; border:1px solid var(--line); border-radius:14px; overflow:hidden}
-  .video-frame video{width:100%; height:100%; display:block; object-fit:contain}
+  .shot-row figcaption{padding:10px 14px; font-size:.83rem; font-weight:700; color:var(--muted); background:var(--surface)}
 
   /* resume */
-  .resume-grid{display:grid; grid-template-columns:1.35fr .85fr; gap:20px; align-items:start}
-  .panel{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:26px 26px 10px}
-  .panel h3{font-size:1.3rem; margin-bottom:18px}
-  .job{padding:0 0 20px 20px; border-left:2px solid var(--line); position:relative; margin-left:5px}
-  .job::before{content:""; position:absolute; left:-7px; top:6px; width:12px; height:12px; border-radius:50%; background:var(--gold-bright); border:2px solid var(--surface)}
-  .job:last-child{padding-bottom:14px}
-  .job .when{font-size:.82rem; font-weight:800; color:var(--gold); letter-spacing:.04em}
-  .job h4{margin:3px 0 2px; font-size:1.05rem; font-weight:800; font-family:"Manrope",sans-serif}
-  .job .org{color:var(--muted); font-weight:700; font-size:.9rem; margin-bottom:6px}
-  .job ul{margin:0; padding-left:18px; color:var(--muted); font-size:.94rem}
-  .job li{margin-bottom:3px}
-  .skill-group{margin-bottom:18px}
-  .skill-group h4{margin:0 0 9px; font-size:.86rem; letter-spacing:.07em; text-transform:uppercase; color:var(--muted); font-family:"Manrope",sans-serif}
-  .chips{display:flex; flex-wrap:wrap; gap:8px}
-  .chip{background:var(--chip); border:1px solid var(--line); border-radius:999px; padding:6px 13px; font-size:.86rem; font-weight:700}
-  .fact{padding:11px 0; border-bottom:1px solid var(--line); font-size:.95rem}
+  .resume-grid{display:grid; grid-template-columns:1.38fr .82fr; gap:20px; align-items:start}
+  .panel{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:24px 24px 14px; box-shadow:var(--shadow); min-width:0}
+  .panel h3{font-size:1.26rem; margin-bottom:16px}
+  .job{padding:0 0 18px 18px; border-left:2px solid var(--line); position:relative; margin-left:5px}
+  .job::before{content:""; position:absolute; left:-7px; top:5px; width:12px; height:12px; border-radius:50%; background:var(--gold-bright); border:2px solid var(--surface)}
+  .job:last-child{padding-bottom:8px}
+  .job-top{display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:6px}
+  .job .when{font-size:.75rem; font-weight:800; color:var(--gold); letter-spacing:.05em; text-transform:uppercase; background:var(--gold-soft); padding:2px 9px; border-radius:999px; white-space:nowrap}
+  .job h4{margin:4px 0 2px; font-size:1.02rem; font-weight:800; font-family:"Manrope",sans-serif}
+  .job .org{color:var(--muted); font-weight:700; font-size:.86rem; margin-bottom:6px}
+  .job ul{margin:0; padding-left:17px; color:var(--muted); font-size:.91rem}
+  .job li{margin-bottom:4px}
+  .job li b{color:var(--ink)}
+  .skill-group{margin-bottom:16px}
+  .skill-group h4{margin:0 0 8px; font-size:.79rem; letter-spacing:.07em; text-transform:uppercase; color:var(--muted); font-family:"Manrope",sans-serif}
+  .chips{display:flex; flex-wrap:wrap; gap:7px}
+  .chip{background:var(--chip); border:1px solid var(--line); border-radius:999px; padding:5px 11px; font-size:.81rem; font-weight:700}
+  .fact{padding:10px 0; border-bottom:1px solid var(--line); font-size:.91rem}
   .fact:last-child{border-bottom:none}
-  .fact b{display:block; font-size:.8rem; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin-bottom:2px}
+  .fact b{display:block; font-size:.75rem; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin-bottom:2px}
 
   /* why / contact */
   .why-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
-  .why{background:var(--navy); color:#e8eff9; border-radius:var(--radius); padding:24px 22px}
-  .why h3{color:#fff; font-size:1.2rem; margin-bottom:8px}
-  .why p{color:#b9cbe4; margin:0; font-size:.95rem}
-  .why .ic{width:44px; height:44px; border-radius:12px; background:rgba(238,194,106,.18); display:flex; align-items:center; justify-content:center; margin-bottom:14px}
-  .why .ic svg{width:23px; height:23px; color:var(--gold-bright)}
-  .contact-band{margin:64px 0 70px; background:linear-gradient(150deg, var(--navy), var(--navy-2)); border-radius:24px; color:#eef3fa; padding:40px 34px; position:relative; overflow:hidden}
-  .contact-band h2{color:#fff; font-size:clamp(1.7rem,4vw,2.3rem)}
-  .contact-band p{color:#c3d3e8; max-width:60ch}
-  .contact-actions{display:flex; flex-wrap:wrap; gap:12px; margin-top:24px}
-  .contact-lines{display:flex; flex-wrap:wrap; gap:10px 30px; margin-top:22px; font-weight:700}
-  .contact-lines a{color:#ffe9b8; text-decoration:none; display:inline-flex; gap:8px; align-items:center; min-height:36px}
-  .contact-lines svg{width:17px; height:17px}
-  footer{border-top:1px solid var(--line); padding:22px 0 96px; color:var(--muted); font-size:.88rem}
-  footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap}
+  .why{background:var(--navy); color:#e8eff9; border-radius:var(--radius); padding:24px 22px; box-shadow:var(--shadow)}
+  .why h3{color:#fff; font-size:1.15rem; margin-bottom:8px}
+  .why p{color:#b9cbe4; margin:0; font-size:.92rem}
+  .why .ic{width:44px; height:44px; border-radius:12px; background:rgba(240,195,109,.18); display:flex; align-items:center; justify-content:center; margin-bottom:14px}
+  .why .ic svg{width:22px; height:22px; color:var(--gold-bright)}
 
-  /* mobile call bar */
+  .contact-band{
+    margin:56px 0 56px; background:linear-gradient(150deg, var(--navy), var(--navy-2));
+    border-radius:24px; color:#eef3fa; padding:36px 32px; position:relative; overflow:hidden; box-shadow:var(--shadow);
+    display:grid; grid-template-columns:1.15fr .85fr; gap:26px; align-items:center;
+  }
+  .contact-band h2{color:#fff; font-size:clamp(1.6rem,3.6vw,2.15rem)}
+  .contact-band p{color:#c3d3e8; max-width:52ch; margin:10px 0 0}
+  .contact-actions{display:flex; flex-wrap:wrap; gap:10px; margin-top:22px}
+  .contact-cards{display:grid; gap:10px; min-width:0}
+  .c-card{
+    background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.15); border-radius:14px;
+    padding:12px 15px; display:flex; align-items:center; gap:12px; color:#fff; text-decoration:none;
+    min-width:0; transition:background .18s ease;
+  }
+  .c-card:hover{background:rgba(255,255,255,.15)}
+  .c-card svg{width:19px; height:19px; color:var(--gold-bright); flex:none}
+  .c-card div{min-width:0}
+  .c-card small{display:block; font-size:.73rem; color:#b4c6de; text-transform:uppercase; letter-spacing:.06em; font-weight:700}
+  .c-card b{font-size:.93rem; font-weight:700; color:#fff; overflow-wrap:anywhere}
+
+  footer{border-top:1px solid var(--line); padding:22px 0 92px; color:var(--muted); font-size:.85rem}
+  footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; align-items:center}
+  .top-link{color:var(--ink); font-weight:700; text-decoration:none}
+
+  /* mobile sticky call bar */
   .callbar{display:none}
   @media (max-width:760px){
-    .callbar{display:flex; position:fixed; left:0; right:0; bottom:0; z-index:60; gap:10px;
+    .callbar{
+      display:flex; position:fixed; left:0; right:0; bottom:0; z-index:60; gap:10px;
       padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
-      background:color-mix(in srgb, var(--surface) 94%, transparent); backdrop-filter:blur(10px); border-top:1px solid var(--line)}
-    .callbar a{flex:1; justify-content:center; min-height:50px; font-size:.95rem}
+      background:color-mix(in srgb, var(--surface) 95%, transparent); backdrop-filter:blur(12px); border-top:1px solid var(--line);
+    }
+    .callbar a{flex:1; justify-content:center; min-height:46px; font-size:.93rem}
   }
 
-  .reveal{animation:rise .6s ease both}
-  @keyframes rise{from{opacity:0; transform:translateY(14px)} to{opacity:1; transform:none}}
-  @media (prefers-reduced-motion: reduce){ .reveal{animation:none} }
-
+  /* ---------- Tablet & Mobile Breakpoints ---------- */
   @media (max-width:900px){
-    .hero-in{grid-template-columns:1fr; gap:30px; padding:40px 0 48px}
-    .photo-card{max-width:420px}
+    .hero-in{grid-template-columns:1fr; gap:28px; padding:36px 0 44px}
+    .photo-card{max-width:360px; margin:0 auto; width:100%}
     .svc-grid{grid-template-columns:1fr 1fr}
     .why-grid{grid-template-columns:1fr}
     .resume-grid{grid-template-columns:1fr}
+    .contact-band{grid-template-columns:1fr; padding:28px 22px}
     .stats-in{grid-template-columns:repeat(2,1fr)}
     .stat:nth-child(3){border-left:none}
     .stat{border-top:1px solid var(--line)}
     .stat:nth-child(-n+2){border-top:none}
   }
-  @media (max-width:560px){
-    .svc-grid,.work-grid,.svc-visual{grid-template-columns:1fr}
-    .topnav-in{flex-wrap:nowrap; min-height:52px; gap:8px}
+
+  @media (max-width:600px){
+    .wrap{padding:0 16px}
+    .topnav-in{min-height:54px; gap:6px}
     .brand{display:none}
-    .navlinks{flex-wrap:nowrap; gap:0; width:100%; justify-content:space-between}
-    .navlinks a{padding:10px 6px; font-size:.84rem; white-space:nowrap}
-    section{padding-top:48px}
-    .contact-band{padding:30px 22px}
+    .nav-right{width:100%; justify-content:space-between}
+    .navlinks{flex:1; justify-content:space-between; gap:2px}
+    .navlinks a{padding:8px 8px; font-size:.84rem; white-space:nowrap}
+    .theme-btn{width:36px; height:36px}
+
+    section{padding-top:44px}
+    .svc-grid, .work-grid, .hit-grid, .shot-row{grid-template-columns:1fr}
+    .maya-metrics{grid-template-columns:repeat(3,1fr); gap:8px}
+    .maya-stat{padding:10px 8px; text-align:center}
+    .maya-stat b{font-size:1.25rem}
+    .maya-stat span{font-size:.72rem}
+
+    /* Native-app horizontal swipe tabs on mobile */
+    .filters{flex-wrap:nowrap; overflow-x:auto; -webkit-overflow-scrolling:touch; scrollbar-width:none; padding-bottom:4px; margin-right:-16px; padding-right:16px}
+    .filters::-webkit-scrollbar{display:none}
+    .ih3d-bar{flex-wrap:nowrap; overflow-x:auto; -webkit-overflow-scrolling:touch; scrollbar-width:none; padding-bottom:4px}
+    .ih3d-bar::-webkit-scrollbar{display:none}
+
+    .work-body{padding:18px 16px 20px}
+    .panel{padding:20px 16px 12px}
+    .job{padding-left:15px}
+    .job-top{flex-direction:column; align-items:flex-start; gap:4px}
+
+    .hero-cta .btn, .contact-actions .btn{flex:1 1 100%}
+    .contact-band{padding:26px 18px; margin:44px 0 44px; border-radius:20px}
+    .sec-head-row .btn{width:100%}
   }
+
   @media print{
-    .topnav,.callbar,.hero-cta,.filters,.contact-actions,.ih3d-wrap{display:none !important}
+    .topnav,.callbar,.hero-cta,.filters,.contact-actions,.ih3d-wrap,.theme-btn{display:none !important}
     body{background:#fff}
-    section{padding-top:28px}
+    section{padding-top:26px}
     .hero{background:#0b2447 !important; -webkit-print-color-adjust:exact; print-color-adjust:exact}
   }
 </style>
 </head>
 <body>
 
-<nav class="topnav">
+<nav class="topnav" aria-label="Primary navigation">
   <div class="wrap topnav-in">
-    <a class="brand" href="#top">Areef <span>· AI Video Creator</span></a>
-    <div class="navlinks">
-      <a href="#services">Services</a>
-      <a href="#work">Portfolio</a>
-      <a href="#resume">Resume</a>
-      <a href="#contact">Contact</a>
+    <a class="brand" href="#top"><span class="brand-dot" aria-hidden="true"></span> Areef <span>· AI Video Creator</span></a>
+    <div class="nav-right">
+      <div class="navlinks">
+        <a href="#services">Services</a>
+        <a href="#work">Portfolio</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="theme-btn" id="themeToggle" type="button" aria-label="Toggle light or dark theme" title="Toggle theme">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+      </button>
     </div>
   </div>
 </nav>
@@ -320,16 +434,21 @@
 <header class="hero" id="top">
   <div class="wrap hero-in">
     <div>
-      <span class="avail"><span class="dot"></span> Available for on-site work in Ahmedabad</span>
+      <span class="avail"><span class="dot"></span> Available for On-Site Roles in Ahmedabad</span>
       <h1>Areef</h1>
-      <p class="role">AI Video Creator · AI Coding</p>
-      <p class="lede">I create AI-powered videos end to end — AI presenter series, UGC and brand videos, commercial ad films, reels and social media creatives. Three years of daily AI video, image and design work, with published work across Facebook, Pinterest and my own platform.</p>
+      <p class="role">AI Video Creator · UGC &amp; Commercial Ads · AI Coding</p>
+      <p class="lede">I turn brand briefs into scroll-stopping AI videos — from AI presenter series and UGC product reels to commercial ad films — handling scripting, generation, editing, and publishing end to end.</p>
+      <div class="hero-proof">
+        <span class="proof-pill"><b>203K+</b> Views in 90 Days</span>
+        <span class="proof-pill"><b>3+ Years</b> Daily AI Workflow</span>
+        <span class="proof-pill"><b>Script → Edit</b> Full Pipeline</span>
+      </div>
       <div class="hero-cta">
         <a class="btn btn-gold" href="https://wa.me/919521673127?text=Hi%20Areef%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20the%20AI%20video%20role." target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.3.8-1.7 1.6-2.4 1.6-.6.1-1.4.2-4.7-1-4-1.6-6.5-5.7-6.7-6-.2-.3-1.6-2.1-1.6-4s.9-2.8 1.3-3.2c.4-.4.8-.5 1-.5h.8c.3 0 .6-.1.9.7l1.3 3.1c.1.3.1.6-.1.9l-.6.9-.6.7c-.2.2-.4.4-.2.8.2.4 1 1.6 2.1 2.6 1.4 1.3 2.6 1.7 3 1.8.4.2.6.1.8-.1l1-1.2c.3-.3.5-.3.9-.2l3 1.4c.4.2.7.3.8.5 0 .1 0 .7-.2 1.3Z"/></svg>
           WhatsApp Me
         </a>
-        <a class="btn btn-gold" href="assets/Areef-Resume.pdf" download>
+        <a class="btn btn-outline-light" href="assets/Areef-Resume.pdf" download>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
           Download Resume (PDF)
         </a>
@@ -339,14 +458,14 @@
         </a>
       </div>
       <div class="hero-meta">
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Rajasthan, India — ready to relocate to Ahmedabad</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Rajasthan → Relocating to Ahmedabad</span>
         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg> Full-time · On-site</span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Can join at short notice</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Immediate / Short Notice</span>
       </div>
     </div>
     <div class="photo-card">
       <div class="photo-frame">
-        <img src="assets/image-01.jpg" alt="Portrait of Areef in a navy blazer and white shirt against a plain light grey background" />
+        <img src="assets/image-01.jpg" alt="Portrait of Areef in a navy blazer and white shirt" />
       </div>
       <div class="photo-tag">
         <div><b>Areef</b><small>AI Video Creator · AI Coding</small></div>
@@ -358,10 +477,10 @@
 
 <div class="stats">
   <div class="wrap stats-in">
-    <div class="stat"><b>3+</b><span>Years creating AI content</span></div>
-    <div class="stat"><b>30</b><span>AI guides &amp; articles published</span></div>
-    <div class="stat"><b>50</b><span>Colouring pages designed</span></div>
-    <div class="stat"><b>60+</b><span>Free resources published</span></div>
+    <div class="stat"><b>3+ Years</b><span>Daily AI video &amp; design work</span></div>
+    <div class="stat"><b>203K+</b><span>Facebook views in 90 days</span></div>
+    <div class="stat"><b>30+</b><span>AI guides &amp; articles published</span></div>
+    <div class="stat"><b>60+</b><span>Free digital resources &amp; tools</span></div>
   </div>
 </div>
 
@@ -369,41 +488,59 @@
 <!-- ================= SERVICES ================= -->
 <section id="services">
   <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="gold-rule"></div>
-      <h2>What I Can Create</h2>
-      <p>Video and design work for brands, apps and creators on Instagram, YouTube and WhatsApp — produced with AI video tools and finished by hand, so one idea can become a full set of ready-to-post content in days, not weeks.</p>
+    <div class="sec-head">
+      <span class="sec-kicker">Core Capabilities</span>
+      <h2>What I Can Create for Your Team</h2>
+      <p>Built with AI video tools and finished by hand — turning one idea into a full set of ready-to-publish reels, ads, and creatives in days.</p>
     </div>
     <div class="svc-grid">
-      <article class="svc reveal">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 8-6 4 6 4V8Z"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg></div>
-        <h3>AI Video Creation</h3>
-        <p>Complete AI-generated videos from a brief or script — scenes, characters and motion generated with AI tools, then edited with music, captions and sound so the final video is ready to publish.</p>
+      <article class="svc">
+        <div class="svc-top">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 8-6 4 6 4V8Z"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg></div>
+          <h3>AI Video Creation</h3>
+        </div>
+        <p>Complete AI-generated videos from brief to final cut — scenes, motion, music, captions, and sound design.</p>
+        <div class="svc-tags"><span class="svc-tag">AI Scenes</span><span class="svc-tag">Sound &amp; Captions</span><span class="svc-tag">Ready to Post</span></div>
       </article>
-      <article class="svc reveal">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6L18.5 9l-4.6 1.4L12 15l-1.9-4.6L5.5 9l4.6-1.4L12 3Z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8.8-2Z"/></svg></div>
-        <h3>AI Presenter Videos</h3>
-        <p>Talking-presenter videos with an AI host — scripts and hooks written by me, presenter generated with AI tools, and finished with captions and on-screen text, like my English With Maya’s Family series.</p>
+      <article class="svc">
+        <div class="svc-top">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6L18.5 9l-4.6 1.4L12 15l-1.9-4.6L5.5 9l4.6-1.4L12 3Z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8.8-2Z"/></svg></div>
+          <h3>AI Presenter Videos</h3>
+        </div>
+        <p>Consistent AI host series with custom scripts, hooks, and on-screen graphics — like my Maya's Family channel.</p>
+        <div class="svc-tags"><span class="svc-tag">AI Host</span><span class="svc-tag">Daily Series</span><span class="svc-tag">203K+ Views</span></div>
       </article>
-      <article class="svc reveal">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M12 18h.01"/></svg></div>
-        <h3>Reels &amp; Shorts</h3>
-        <p>Vertical reels and shorts with a hook in the first 2 seconds — trending audio, bold on-screen text and a clear call-to-action, formatted for Instagram, YouTube and TikTok.</p>
+      <article class="svc">
+        <div class="svc-top">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M12 18h.01"/></svg></div>
+          <h3>Reels &amp; Shorts</h3>
+        </div>
+        <p>Vertical short-form videos with 2-second hooks, dynamic captions, and clear CTAs for Instagram, YouTube &amp; X.</p>
+        <div class="svc-tags"><span class="svc-tag">9:16 Vertical</span><span class="svc-tag">2s Hooks</span><span class="svc-tag">CapCut</span></div>
       </article>
-      <article class="svc reveal">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/><path d="M10 10h.01M14 10h.01"/></svg></div>
-        <h3>Commercial Ad Films</h3>
-        <p>Short ad films for products and launches — concept, AI generation, animation, voiceover and final edit, like the Begin Again and Christmas book ads in my portfolio below.</p>
+      <article class="svc">
+        <div class="svc-top">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/></svg></div>
+          <h3>Commercial Ad Films</h3>
+        </div>
+        <p>Product and launch ad films covering concept, AI animation, voiceover, and pacing — like Begin Again &amp; Christmas Book.</p>
+        <div class="svc-tags"><span class="svc-tag">Product Ads</span><span class="svc-tag">Voiceover</span><span class="svc-tag">Storytelling</span></div>
       </article>
-      <article class="svc reveal">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></div>
-        <h3>UGC &amp; Brand Videos</h3>
-        <p>UGC-style product demos, reviews and talking-head clips for apps and brands — scripted, created and edited end to end, in the natural style that performs on social media.</p>
+      <article class="svc">
+        <div class="svc-top">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></div>
+          <h3>UGC &amp; Brand Videos</h3>
+        </div>
+        <p>Natural, high-retention app demos, reviews, and talking-head UGC clips — currently producing for Repz App.</p>
+        <div class="svc-tags"><span class="svc-tag">Face-to-Camera</span><span class="svc-tag">App Demos</span><span class="svc-tag">Multi-Platform</span></div>
       </article>
-      <article class="svc reveal">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 18-7-4 14-6-4-3 5v-6L3 11Z"/></svg></div>
-        <h3>Social Media Creatives &amp; Design</h3>
-        <p>Scroll-stopping posters, carousels, catalogues, story images and video ads for Meta and YouTube — plus Hindi and English scripts and voiceovers for the audience you want to reach.</p>
+      <article class="svc">
+        <div class="svc-top">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 18-7-4 14-6-4-3 5v-6L3 11Z"/></svg></div>
+          <h3>Social Creatives &amp; Bilingual Copy</h3>
+        </div>
+        <p>Posters, carousels, catalogues, and Meta ad creatives — plus Hindi &amp; English scripts tailored to Indian audiences.</p>
+        <div class="svc-tags"><span class="svc-tag">Canva &amp; PS</span><span class="svc-tag">Hindi &amp; English</span><span class="svc-tag">Meta Ads</span></div>
       </article>
     </div>
   </div>
@@ -412,23 +549,28 @@
 <!-- ================= PORTFOLIO ================= -->
 <section id="work">
   <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="gold-rule"></div>
+    <div class="sec-head">
+      <span class="sec-kicker">Selected Work</span>
       <h2>Featured Portfolio</h2>
-      <p>My video work first — ad films, brand videos, AI presenter series and UGC — plus my current work: JoJo’s Blocks, my main site, and the Ironhills 3D world built with Travis Cook.</p>
+      <p>Browse by category — starting with AI Video &amp; UGC work, followed by Web Platforms, Tools, Interactive 3D, and Design.</p>
     </div>
     <div class="filters" role="group" aria-label="Filter portfolio">
-      <button class="fbtn" type="button" data-filter="all" aria-pressed="false">All Work</button>
-      <button class="fbtn" type="button" data-filter="video" aria-pressed="true">AI Video &amp; UGC</button>
-      <button class="fbtn" type="button" data-filter="web3d" aria-pressed="false">Web, Tools &amp; 3D</button>
-      <button class="fbtn" type="button" data-filter="design" aria-pressed="false">Design</button>
+      <button class="fbtn" type="button" data-filter="video" aria-pressed="true">AI Video &amp; UGC <span class="cnt">(4)</span></button>
+      <button class="fbtn" type="button" data-filter="web3d" aria-pressed="false">Web, Tools &amp; 3D <span class="cnt">(6)</span></button>
+      <button class="fbtn" type="button" data-filter="design" aria-pressed="false">Design <span class="cnt">(2)</span></button>
+      <button class="fbtn" type="button" data-filter="all" aria-pressed="false">All Work <span class="cnt">(12)</span></button>
     </div>
+
     <div class="work-grid">
-      <article class="work work-wide reveal" data-cat="video">
+      <!-- 1. Rajni Garments -->
+      <article class="work work-wide" data-cat="video">
         <div class="work-body">
-          <span class="kicker">Brand Work · Rajni Garments</span>
+          <div class="work-head">
+            <span class="kicker">Brand Work · Rajni Garments</span>
+            <span class="work-badge">Instagram Reels &amp; Catalogue</span>
+          </div>
           <h3>Rajni Garments — Videos &amp; Catalogue</h3>
-          <p>I helped Rajni Garments digitally — nightwear catalogue, story images and videos. These two reels ran on their main account.</p>
+          <p>Launched the brand's digital presence from scratch: product nightwear catalogue, story creatives, and promotional reels published on their main Instagram account.</p>
           <div class="reel-grid">
             <div class="embed-wrap">
               <div class="embed-card">
@@ -444,16 +586,21 @@
             </div>
           </div>
           <div class="result">
-            <span class="pill">Nightwear catalogue</span>
-            <span class="pill">Story images &amp; videos</span>
+            <span class="pill"><b>Deliverables:</b> Nightwear catalogue</span>
+            <span class="pill">Story images &amp; promotional reels</span>
           </div>
         </div>
       </article>
-      <article class="work work-wide reveal" data-cat="video">
+
+      <!-- 2. Personal Ad Films -->
+      <article class="work work-wide" data-cat="video">
         <div class="work-body">
-          <span class="kicker">My Own Commercial Ads · Watch Them Play</span>
-          <h3>My Personal Ad Films — Begin Again &amp; Christmas Book</h3>
-          <p>Three ad films I made for my own books — concept, AI generation, animation, voiceover and edit, all by me. Press play to watch.</p>
+          <div class="work-head">
+            <span class="kicker">Commercial Ads · Self-Produced</span>
+            <span class="work-badge">3 Ad Films</span>
+          </div>
+          <h3>Personal Ad Films — Begin Again &amp; Christmas Book</h3>
+          <p>Three end-to-end commercial ad films produced for my published books — handling concept, AI scene generation, animation, voiceover, and final edit.</p>
           <div class="reel-grid reel-grid-3">
             <div class="embed-wrap">
               <div class="embed-card">
@@ -476,69 +623,87 @@
             </div>
           </div>
           <div class="result">
-            <span class="pill">Begin Again paperback on Amazon — $21.99</span>
-            <span class="pill">Christmas book on Amazon — $10.99</span>
+            <span class="pill"><b>Amazon:</b> Begin Again ($21.99)</span>
+            <span class="pill"><b>Amazon:</b> Christmas Book ($10.99)</span>
           </div>
         </div>
       </article>
-      <article class="work work-wide reveal" data-cat="video">
+
+      <!-- 3. Repz App -->
+      <article class="work work-wide" data-cat="video">
         <div class="work-body">
-          <span class="kicker">Current Work · UGC Videos · Repz App</span>
+          <div class="work-head">
+            <span class="kicker">Current Role · Repz App</span>
+            <span class="work-badge">Active UGC Creator</span>
+          </div>
           <h3>Repz App — UGC Video Creator</h3>
-          <p>I create UGC videos for Repz, the HYROX training app — script, filming, edit and captions, posted across all major platforms.</p>
+          <p>Producing high-retention UGC fitness videos for the Repz HYROX training app — managing hook scripting, filming, editing, captions, and multi-platform distribution.</p>
           <figure class="work-thumb">
-            <img src="assets/repz-hyrox.jpg" alt="Photo of an athlete pushing a weighted sled during HYROX-style functional training in a gym" loading="lazy" />
+            <img src="assets/repz-hyrox.jpg" alt="Athlete pushing a weighted sled during HYROX-style functional training in a gym" loading="lazy" />
             <span class="thumb-badge"><span class="dot"></span> Current Work</span>
-            <figcaption>HYROX-style functional training — the sled push, at the heart of my Repz UGC videos</figcaption>
+            <figcaption>HYROX-style functional training — core theme of my Repz UGC content</figcaption>
           </figure>
           <div class="result">
-            <span class="pill">Script · Filming · Edit · Captions</span>
-            <span class="pill">Instagram · TikTok · YouTube Shorts · Facebook · X</span>
+            <span class="pill"><b>Workflow:</b> Script · Film · Edit · Captions</span>
+            <span class="pill">Instagram · TikTok · Shorts · Facebook · X</span>
           </div>
           <a class="ext" href="https://www.repz.app/" target="_blank" rel="noopener">Visit the Repz app — repz.app <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
         </div>
       </article>
-      <article class="work work-wide reveal" data-cat="video">
+
+      <!-- 4. English With Maya's Family -->
+      <article class="work work-wide" data-cat="video">
         <div class="work-body">
-          <span class="kicker">My Facebook Page · AI Presenter Channel · Grown by Me</span>
-          <h3>English With Maya’s Family</h3>
-          <p>My own English-learning Facebook Page with Maya, an AI presenter I created — scripts, AI videos, editing and publishing, all by me.</p>
-          <div class="result">
-            <span class="pill"><b>2,760</b>&nbsp;followers</span>
-            <span class="pill"><b>203K</b>&nbsp;views · last 90 days</span>
+          <div class="work-head">
+            <span class="kicker">AI Presenter Channel · Grown Organically</span>
+            <span class="work-badge">203K+ Views / 90 Days</span>
           </div>
-          <div class="hit-head">Top Videos — 50,000+ Views</div>
+          <h3>English With Maya’s Family</h3>
+          <p>Created and scaled an English-learning Facebook page hosted by 'Maya', a custom AI presenter — handling lesson planning, AI video generation, editing, and daily publishing.</p>
+          <div class="maya-metrics">
+            <div class="maya-stat"><b>203K</b><span>Views (90d)</span></div>
+            <div class="maya-stat"><b>2,760</b><span>Followers</span></div>
+            <div class="maya-stat"><b>97</b><span>Videos (90d)</span></div>
+          </div>
+          <div class="hit-head">Top Performing Reels (50,000+ Views)</div>
           <div class="hit-grid">
             <div class="hit">
               <div class="hit-video">
+                <div class="fb-note">Facebook Reel Preview<br/>Tap link below if blocked.</div>
                 <iframe title="Borrow vs Lend — English With Maya's Family video, 79,239 views" src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1641395173996127%2F&amp;show_text=false" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer" loading="lazy" scrolling="no" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>
               </div>
               <div class="views">79,239 <small>views</small></div>
               <h4>Borrow vs Lend: Stop Making This Common English Mistake</h4>
-              <div class="meta">972 reactions · 55 shares · Published 1 Oct 2026</div>
-              <a class="ext" href="https://facebook.com/reel/1641395173996127/" target="_blank" rel="noopener">Watch this video on Facebook <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+              <div class="meta">972 reactions · 55 shares · 1 Oct 2026</div>
+              <a class="ext" href="https://facebook.com/reel/1641395173996127/" target="_blank" rel="noopener">Watch on Facebook <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
             </div>
             <div class="hit">
               <div class="hit-video">
+                <div class="fb-note">Facebook Reel Preview<br/>Tap link below if blocked.</div>
                 <iframe title="ON AND OFF — English With Maya's Family video, 51,614 views" src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1442025214560913%2F&amp;show_text=false" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer" loading="lazy" scrolling="no" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>
               </div>
               <div class="views">51,614 <small>views</small></div>
               <h4>ON AND OFF — Learn This Everyday English Phrase with Maya &amp; Alex</h4>
-              <div class="meta">1,142 reactions · 147 shares · Published 29 Oct 2026</div>
-              <a class="ext" href="https://facebook.com/reel/1442025214560913/" target="_blank" rel="noopener">Watch this video on Facebook <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+              <div class="meta">1,142 reactions · 147 shares · 29 Oct 2026</div>
+              <a class="ext" href="https://facebook.com/reel/1442025214560913/" target="_blank" rel="noopener">Watch on Facebook <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
             </div>
           </div>
         </div>
       </article>
-      <article class="work work-wide work-ironhills reveal" id="ironhills" data-cat="web3d">
+
+      <!-- 5. Ironhills 3D -->
+      <article class="work work-wide work-ironhills" id="ironhills" data-cat="web3d">
         <div class="work-body">
-          <span class="kicker">Current Work · Client Collaboration · With Travis Cook</span>
+          <div class="work-head">
+            <span class="kicker">Client Collaboration · Travis Cook</span>
+            <span class="work-badge">Interactive 3D World</span>
+          </div>
           <h3>Ironhills / Veriland — Fantasy World &amp; 3D Model</h3>
-          <p>Veriland is a D&amp;D-style fantasy world created by Travis Cook — and I’m designing the whole world for him: a 40 km region map and full 3D models of all its locations — Ironhelm, the Great Forge, the Forest Belt, Cavetown, Rustflow and the North Ridge — in one explorable world. Still in progress; try the live 3D model below.</p>
+          <p>Designed a 40 km D&amp;D-style fantasy region map and built an interactive Three.js 3D world featuring 5 explorable locations: Ironhelm, The Great Forge, Forest Belt, Cavetown, and Rustflow.</p>
           <div class="ih3d-wrap">
             <div class="ih3d" id="ih3d" role="application" aria-label="Interactive 3D model of the Ironhills world — drag to orbit, pinch or use the zoom buttons to zoom">
               <span class="ih3d-badge"><span class="dot"></span> Live 3D — runs on this page</span>
-              <div class="ih3d-fallback" id="ih3dFallback">The interactive 3D model could not start in this browser — the screenshots below show the Ironhills world, and the full-size version is linked under them.</div>
+              <div class="ih3d-fallback" id="ih3dFallback">The interactive 3D model could not start in this browser — screenshots below show the Ironhills world.</div>
             </div>
             <div class="ih3d-bar" role="group" aria-label="Ironhills 3D world controls">
               <button type="button" class="ih3d-btn" data-view="overview" aria-pressed="true">Overview</button>
@@ -554,109 +719,147 @@
               <button type="button" class="ih3d-btn" id="ihZoomOut" aria-label="Zoom the 3D view out">Zoom −</button>
               <button type="button" class="ih3d-btn" id="ihZoomIn" aria-label="Zoom the 3D view in">Zoom +</button>
             </div>
-            <p class="ih3d-hint">Drag — orbit · Pinch or Zoom buttons — zoom · Right-drag — pan · Pick a location above to fly there</p>
+            <p class="ih3d-hint">Drag to orbit · Pinch or Zoom buttons to zoom · Pick a location above to fly there</p>
           </div>
           <div class="shot-row">
             <figure>
-              <img src="assets/image-13.jpg" alt="Screenshot of the Ironhills 3D world built by Areef — the Ironhelm city model with its labelled districts and the Great Forge, with the Forest Belt forest model in the foreground" loading="lazy" />
-              <figcaption>Ironhelm city model (10 districts, Great Forge) and the Forest Belt — inside the live 3D world</figcaption>
+              <img src="assets/image-13.jpg" alt="Ironhelm city model with its labelled districts and the Great Forge" loading="lazy" />
+              <figcaption>Ironhelm city model (10 districts, Great Forge) and Forest Belt</figcaption>
             </figure>
             <figure>
-              <img src="assets/image-14.jpg" alt="Golden-hour view of the Ironhills 3D world — the Great Forge glowing across the 40 km region at sunset, with the Forest Belt in the foreground" loading="lazy" />
-              <figcaption>Golden-hour lighting across the 40 km region — the Forge glowing in the distance</figcaption>
+              <img src="assets/image-14.jpg" alt="Golden-hour view of the Ironhills 3D world at sunset" loading="lazy" />
+              <figcaption>Golden-hour lighting across the 40 km region</figcaption>
             </figure>
           </div>
           <div class="result">
-            <span class="pill">Client: Travis Cook</span>
-            <span class="pill">Status: <b>in progress</b></span>
-            <span class="pill"><b>5</b>&nbsp;locations in full 3D</span>
+            <span class="pill"><b>Client:</b> Travis Cook</span>
+            <span class="pill"><b>Scale:</b> 5 locations in 3D</span>
+            <span class="pill">Status: in progress</span>
           </div>
-          <a class="ext" href="https://muse.ai/s/ironhills-3d-world-xoc6xnvxtxanxkmw/6vyaiF6_m-39QAY0TW4tTMLWvr_t9bOw63Nzuln2giY" target="_blank" rel="noopener">Open the full-size 3D world in a new tab <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+          <a class="ext" href="https://muse.ai/s/ironhills-3d-world-xoc6xnvxtxanxkmw/6vyaiF6_m-39QAY0TW4tTMLWvr_t9bOw63Nzuln2giY" target="_blank" rel="noopener">Open full-size 3D world <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
         </div>
       </article>
-      <article class="work work-jojo reveal" data-cat="web3d">
-        <img src="assets/image-07.jpg" alt="JoJo's Blocks Pinterest cover — the brand banner with the Begin Again, Again 2027 Reset Kit and the My First ABC Book, Animal Explorer, Community Helpers and Space Adventure book covers" loading="lazy" />
+
+      <!-- 6. JoJo's Blocks -->
+      <article class="work work-jojo" data-cat="web3d">
+        <img src="assets/image-07.jpg" alt="JoJo's Blocks Pinterest cover and book collection" loading="lazy" />
         <div class="work-body">
-          <span class="kicker">Current Work · My Main Site</span>
-          <h3>JoJo’s Blocks — My Main Site</h3>
-          <p>My main site and current work — a creative publishing &amp; digital products platform I built and run end to end.</p>
+          <div class="work-head">
+            <span class="kicker">Flagship Platform</span>
+            <span class="work-badge">Live</span>
+          </div>
+          <h3>JoJo’s Blocks — Main Platform</h3>
+          <p>Creative publishing &amp; digital products hub built and run end to end — blog, store, and 60+ free resources.</p>
           <div class="result">
-            <span class="pill">Status: <b>live &amp; current work</b></span>
-            <span class="pill"><b>60+</b>&nbsp;free resources</span>
+            <span class="pill"><b>60+</b> free resources</span>
+            <span class="pill"><b>30+</b> AI guides</span>
           </div>
-          <a class="ext" href="https://jojosblocks.online" target="_blank" rel="noopener">Visit my main site — jojosblocks.online <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+          <a class="ext" href="https://jojosblocks.online" target="_blank" rel="noopener">Visit jojosblocks.online <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
         </div>
       </article>
-      <article class="work work-yellow reveal" data-cat="web3d">
-        <img src="assets/image-08.jpg" alt="Screenshot of the Yellow Vibes website homepage — 'Glow in your yellow era', luxury Korean beauty wrapped in butter yellow, with Discover Glow and View Collections buttons" loading="lazy" />
+
+      <!-- 7. Yellow Vibes -->
+      <article class="work work-yellow" data-cat="web3d">
+        <img src="assets/image-08.jpg" alt="Yellow Vibes Korean Beauty website homepage" loading="lazy" />
         <div class="work-body">
-          <span class="kicker">Website for Customers · Live Example</span>
-          <h3>Yellow Vibes — Korean Beauty Website</h3>
-          <p>A complete customer-facing storefront I built — collections, shop, testimonials and gallery. An example of the website I can build for your brand.</p>
+          <div class="work-head">
+            <span class="kicker">Brand Storefront</span>
+            <span class="work-badge">Live Demo</span>
+          </div>
+          <h3>Yellow Vibes — K-Beauty Store</h3>
+          <p>Full customer-facing e-commerce storefront with collections, shop layout, testimonials, and brand gallery.</p>
           <div class="result">
-            <span class="pill">Status: <b>live website</b></span>
+            <span class="pill">E-Commerce UI</span>
+            <span class="pill">Responsive Design</span>
           </div>
-          <a class="ext" href="https://jojoblock.github.io/Yellow-Vibes/" target="_blank" rel="noopener">Visit Yellow Vibes live <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+          <a class="ext" href="https://jojoblock.github.io/Yellow-Vibes/" target="_blank" rel="noopener">Visit Yellow Vibes <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
         </div>
       </article>
-      <article class="work work-games reveal" data-cat="web3d">
-        <img src="assets/image-09.jpg" alt="Screenshot of the JoJo Games homepage — 'Welcome to JoJo Games!' with five game cards: Animal Guess Game, Memory Match, Flappy Bird, Tic-Tac-Toe Online and Click the Box" loading="lazy" />
+
+      <!-- 8. JoJo Games -->
+      <article class="work work-games" data-cat="web3d">
+        <img src="assets/image-09.jpg" alt="JoJo Games browser games hub homepage" loading="lazy" />
         <div class="work-body">
-          <span class="kicker">My Website · Browser Games · Live</span>
-          <h3>JoJo Games — Free Browser Games</h3>
-          <p>A games hub I built — five free browser games that play instantly, no downloads: Animal Guess, Memory Match, Flappy Bird, Tic-Tac-Toe vs AI and Click the Box.</p>
+          <div class="work-head">
+            <span class="kicker">Interactive Web App</span>
+            <span class="work-badge">5 Games</span>
+          </div>
+          <h3>JoJo Games — Browser Hub</h3>
+          <p>Zero-download browser games hub featuring Animal Guess, Memory Match, Flappy Bird, Tic-Tac-Toe vs AI, and Click the Box.</p>
           <div class="result">
-            <span class="pill">Status: <b>live website</b></span>
-            <span class="pill"><b>5</b>&nbsp;free games</span>
+            <span class="pill"><b>5</b> instant games</span>
+            <span class="pill">HTML / CSS / JS</span>
           </div>
-          <a class="ext" href="https://aarifjojo.github.io/JoJo-Games/" target="_blank" rel="noopener">Play JoJo Games live <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+          <a class="ext" href="https://aarifjojo.github.io/JoJo-Games/" target="_blank" rel="noopener">Play JoJo Games <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
         </div>
       </article>
-      <article class="work work-pinterest reveal" data-cat="web3d">
-        <img src="assets/image-10.jpg" alt="Screenshot of the Pinterest Video Downloader homepage — red Pinterest heading, 'Download any Pinterest video with just one click', a URL paste box with a red Download button and How to Download steps" loading="lazy" />
+
+      <!-- 9. Pinterest Video Downloader -->
+      <article class="work work-pinterest" data-cat="web3d">
+        <img src="assets/image-10.jpg" alt="Pinterest Video Downloader free tool homepage" loading="lazy" />
         <div class="work-body">
-          <span class="kicker">My Website · Free Tool · Live</span>
-          <h3>Pinterest Video Downloader — Free Tool</h3>
-          <p>A free tool I built to download Pinterest videos — paste a Pinterest video URL and download the MP4 in one click.</p>
+          <div class="work-head">
+            <span class="kicker">Utility Web Tool</span>
+            <span class="work-badge">Live Tool</span>
+          </div>
+          <h3>Pinterest Video Downloader</h3>
+          <p>Lightweight free utility tool to paste any Pinterest video URL and download the MP4 in one click.</p>
           <div class="result">
-            <span class="pill">Status: <b>live website</b></span>
+            <span class="pill">1-Click MP4</span>
+            <span class="pill">Free Web Utility</span>
           </div>
-          <a class="ext" href="https://aarifjojo.github.io/pinterest-video-downloader/" target="_blank" rel="noopener">Use Pinterest Video Downloader live <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+          <a class="ext" href="https://aarifjojo.github.io/pinterest-video-downloader/" target="_blank" rel="noopener">Open Tool <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
         </div>
       </article>
-      <article class="work work-class reveal" data-cat="web3d">
-        <img src="assets/image-11.jpg" alt="Screenshot of the JoJo Class homepage — blue header with JoJo Class name and menu, 'Welcome to JoJo Class' heading and a course search box on a blue-purple gradient" loading="lazy" />
+
+      <!-- 10. JoJo Class -->
+      <article class="work work-class" data-cat="web3d">
+        <img src="assets/image-11.jpg" alt="JoJo Class educational platform homepage" loading="lazy" />
         <div class="work-body">
-          <span class="kicker">My Website · Education Platform · Live</span>
-          <h3>JoJo Class — Education Platform</h3>
-          <p>An educational platform I built — Class 6–10 subjects, coding courses, games and question papers, all in one place.</p>
+          <div class="work-head">
+            <span class="kicker">Education Platform</span>
+            <span class="work-badge">Live</span>
+          </div>
+          <h3>JoJo Class — Learning Portal</h3>
+          <p>Structured educational portal combining Class 6–10 subjects, coding courses, interactive games, and question papers.</p>
           <div class="result">
-            <span class="pill">Status: <b>live website</b></span>
+            <span class="pill">Class 6–10</span>
+            <span class="pill">Coding &amp; Papers</span>
           </div>
-          <a class="ext" href="https://aarifjojo.github.io/JoJoClass/" target="_blank" rel="noopener">Visit JoJo Class live <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+          <a class="ext" href="https://aarifjojo.github.io/JoJoClass/" target="_blank" rel="noopener">Visit JoJo Class <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
         </div>
       </article>
-      <article class="work reveal" data-cat="design">
-        <img src="assets/image-15.webp" alt="Illustration in the style of the D&D visuals work — a dragon over a mountain castle, a warrior and a wizard, with a D20 dice" loading="lazy" />
+
+      <!-- 11. D&D Visuals -->
+      <article class="work" data-cat="design">
+        <img src="assets/image-15.webp" alt="Fantasy D&D character and castle scene illustration" loading="lazy" />
         <div class="work-body">
-          <span class="kicker">Freelance · D&amp;D Visuals · 2024</span>
+          <div class="work-head">
+            <span class="kicker">Freelance · 2024</span>
+            <span class="work-badge">Retainer Client</span>
+          </div>
           <h3>D&amp;D Images &amp; Visuals — for Luke</h3>
-          <p>Ongoing D&amp;D characters, scenes and game visuals for client Luke — all AI-generated by me. Image above is a representative illustration; originals no longer available.</p>
+          <p>Ongoing AI-generated Dungeons &amp; Dragons characters, scenes, and game visuals delivered to client briefs (representative illustration shown).</p>
           <div class="result">
-            <span class="pill"><b>CAD $200</b>&nbsp;every two weeks</span>
-            <span class="pill">Client: Luke · 2024</span>
+            <span class="pill"><b>CAD $200</b> / 2 weeks</span>
+            <span class="pill">100% AI-Generated</span>
           </div>
         </div>
       </article>
-      <article class="work reveal" data-cat="design">
-        <img src="assets/image-16.webp" alt="Illustration in the style of the crypto team avatar work — a set of circular team avatars beside a group chat on a phone" loading="lazy" />
+
+      <!-- 12. Crypto Avatars -->
+      <article class="work" data-cat="design">
+        <img src="assets/image-16.webp" alt="Consistent style set of circular crypto team avatars" loading="lazy" />
         <div class="work-body">
-          <span class="kicker">Freelance · Team Avatars · Telegram · 2024</span>
-          <h3>Crypto Team Avatars — Telegram Team</h3>
-          <p>A set of team avatars for a crypto team on Telegram — all AI-generated by me in one consistent style. Image above is a representative illustration; originals no longer available.</p>
+          <div class="work-head">
+            <span class="kicker">Freelance · 2024</span>
+            <span class="work-badge">Brand Identity</span>
+          </div>
+          <h3>Crypto Team Avatars — Telegram</h3>
+          <p>Cohesive set of AI-generated profile avatars created in a unified visual style for an international crypto team (representative illustration shown).</p>
           <div class="result">
-            <span class="pill">Telegram · Crypto team · 2024</span>
-            <span class="pill">Done entirely through AI</span>
+            <span class="pill">Telegram Team</span>
+            <span class="pill">Consistent Visual Set</span>
           </div>
         </div>
       </article>
@@ -667,111 +870,112 @@
 <!-- ================= RESUME ================= -->
 <section id="resume">
   <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="gold-rule"></div>
-      <h2>Resume</h2>
-      <p>AI-focused digital creator with 3+ years of hands-on experience creating, testing and improving AI-generated content for real audiences — video, images, design and social media.</p>
+    <div class="sec-head-row">
+      <div class="sec-head">
+        <span class="sec-kicker">Experience &amp; Credentials</span>
+        <h2>Resume</h2>
+        <p>3+ years of hands-on AI video, design, and digital growth experience — structured in reverse-chronological order.</p>
+      </div>
+      <a class="btn btn-navy" href="assets/Areef-Resume.pdf" download>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        Download PDF Resume
+      </a>
     </div>
     <div class="resume-grid">
-      <div class="panel reveal">
+      <div class="panel">
         <h3>Work Experience</h3>
         <div class="job">
-          <span class="when">2026 — PRESENT</span>
-          <h4>UGC Video Creator — Repz App</h4>
-          <div class="org">Current Work · Fitness App · UGC Content Programme</div>
+          <div class="job-top">
+            <h4>UGC Video Creator — Repz App</h4>
+            <span class="when">2026 — Present</span>
+          </div>
+          <div class="org">Fitness App · UGC Content Programme</div>
           <ul>
-            <li>Currently creating UGC videos for the Repz fitness app — short-form videos and engagement posts built around my own fitness journey.</li>
-            <li>Full UGC process on every video: hook and script to the brief, face-to-camera filming, editing with captions, review and publishing across Instagram, TikTok, YouTube Shorts, Facebook and X.</li>
+            <li><b>Scope:</b> Produce short-form UGC fitness videos and engagement posts for the HYROX training app.</li>
+            <li><b>Pipeline:</b> Hook scripting, face-to-camera filming, caption editing, and cross-posting on Instagram, TikTok, Shorts, Facebook &amp; X.</li>
           </ul>
         </div>
         <div class="job">
-          <span class="when">2026 — PRESENT</span>
-          <h4>Founder &amp; Digital Creator — JoJo’s Blocks</h4>
+          <div class="job-top">
+            <h4>Founder &amp; Digital Creator — JoJo’s Blocks</h4>
+            <span class="when">2026 — Present</span>
+          </div>
           <div class="org">Self-Employed · Remote · jojosblocks.online</div>
           <ul>
-            <li>Built a creative publishing and digital products platform from zero: website, blog, store and social channels.</li>
-            <li>Create AI-generated images, videos and marketing content daily; review every output for quality before publishing.</li>
-            <li>Designed 50 colouring pages, 60+ free resources, a 52-page reset kit, books, stickers and games.</li>
-            <li>Grow Pinterest, Facebook, Instagram and X; run Meta, Pinterest and Google ads tracked with GA4.</li>
+            <li><b>Platform:</b> Built a digital publishing &amp; product platform from scratch (website, blog, store, and web utilities).</li>
+            <li><b>Output:</b> Created 50 colouring pages, 60+ free resources, a 52-page reset kit, books, and daily AI marketing creatives.</li>
+            <li><b>Growth:</b> Manage Pinterest, Facebook, Instagram &amp; X; run Meta, Pinterest, and Google Ads tracked via GA4.</li>
           </ul>
         </div>
         <div class="job">
-          <span class="when">2026 — PRESENT</span>
-          <h4>Content Creator — English With Maya’s Family</h4>
-          <div class="org">Facebook Page · English Learning Videos · 2,760 Followers</div>
+          <div class="job-top">
+            <h4>Content Creator — English With Maya’s Family</h4>
+            <span class="when">2026 — Present</span>
+          </div>
+          <div class="org">Facebook Page · 2,760 Followers</div>
           <ul>
-            <li>Create and publish an ongoing series of short learning videos with an AI presenter — scripts, hooks, captions and vertical video editing.</li>
-            <li>Run the whole page myself: lesson planning, scripts, AI presenter and character generation, thumbnails and publishing.</li>
-            <li>Grew the page with one consistent format posted daily: 97 videos in the last 90 days, 203K views; top videos “Borrow vs Lend” (79,239 views) and “ON AND OFF” (51,614 views).</li>
+            <li><b>Production:</b> Script, generate, edit, and publish daily English-learning reels hosted by AI presenter 'Maya'.</li>
+            <li><b>Impact:</b> 203K views in 90 days (97 videos); top reels hit 79,239 views (“Borrow vs Lend”) and 51,614 views (“ON AND OFF”).</li>
           </ul>
         </div>
         <div class="job">
-          <span class="when">2026 — PRESENT</span>
-          <h4>Fantasy World &amp; 3D Designer — Ironhills / Veriland</h4>
-          <div class="org">Client Collaboration · Travis Cook · Remote · Current Work</div>
+          <div class="job-top">
+            <h4>Fantasy World &amp; 3D Designer — Ironhills / Veriland</h4>
+            <span class="when">2026 — Present</span>
+          </div>
+          <div class="org">Client Collaboration · Travis Cook · Remote</div>
           <ul>
-            <li>Designed the Ironhills fantasy world end to end for Travis Cook, creator of Veriland — 40 km region map with 8 locations and 15 cards, delivered and approved.</li>
-            <li>Currently building the full 3D world: real 3D models of all five locations (Ironhelm city, Forest Belt, Cavetown, Rustflow, North Ridge) in one explorable world with golden-hour lighting, walk mode and fly-through — work in progress.</li>
-            <li>Given full creative freedom on the world; worked through briefs and feedback rounds with the client.</li>
+            <li><b>Worldbuilding:</b> Designed a 40 km fantasy region map (8 locations, 15 cards) — delivered and approved.</li>
+            <li><b>3D Web Build:</b> Building an interactive 3D world with 5 locations, golden-hour lighting, and camera fly-throughs.</li>
           </ul>
         </div>
         <div class="job">
-          <span class="when">JAN 2026 — AUG 2026</span>
-          <h4>Photography &amp; Digital Media Trainee</h4>
+          <div class="job-top">
+            <h4>Photography &amp; Digital Media Trainee</h4>
+            <span class="when">Jan 2026 — Aug 2026</span>
+          </div>
           <div class="org">Digital Studio · Jalore, Rajasthan</div>
           <ul>
-            <li>Assisted with photography and videography for weddings and events; photo editing and image enhancement.</li>
-            <li>Learned the full studio workflow: shooting, editing, file handling and client delivery.</li>
+            <li><b>Production:</b> Assisted in commercial wedding/event photography, videography, lighting, and photo retouching.</li>
+            <li><b>Workflow:</b> Trained end to end in shooting, post-production, file handling, and client delivery.</li>
           </ul>
         </div>
         <div class="job">
-          <span class="when">2024 — 2025</span>
-          <h4>Social Media Handler — Studio Shodowe</h4>
+          <div class="job-top">
+            <h4>Social Media Handler — Studio Shodowe</h4>
+            <span class="when">2024 — 2025</span>
+          </div>
           <div class="org">Remote</div>
           <ul>
-            <li>Managed social media content and posting; supported content planning and audience engagement.</li>
+            <li><b>Execution:</b> Managed daily content publishing, reels scheduling, and audience engagement.</li>
           </ul>
         </div>
         <div class="job">
-          <span class="when">2024</span>
-          <h4>D&amp;D Visual Artist — Freelance for Luke</h4>
-          <div class="org">Remote · International Client</div>
+          <div class="job-top">
+            <h4>Freelance Pinterest Marketer &amp; Digital Designer</h4>
+            <span class="when">2023 — 2025</span>
+          </div>
+          <div class="org">Self-Employed · International Clients</div>
           <ul>
-            <li>Created Dungeons &amp; Dragons images and visuals on an ongoing basis — fantasy characters, scenes and game visuals to client briefs.</li>
-            <li>All work done entirely through AI — every image AI-generated, prompted and finished by me.</li>
-            <li>Regular paid work: CAD $200 every two weeks (about USD $136).</li>
+            <li><b>Marketing:</b> Managed Pinterest boards, SEO pin copy, and content calendars for international clients.</li>
+            <li><b>AI Design:</b> Delivered D&amp;D visuals for client Luke (2024 · CAD $200/2 weeks) and Telegram crypto team avatars (2024).</li>
           </ul>
         </div>
         <div class="job">
-          <span class="when">2024</span>
-          <h4>Team Avatar Designer — Cryptocurrency Team, Telegram</h4>
-          <div class="org">Remote · Telegram</div>
+          <div class="job-top">
+            <h4>Operations &amp; Billing Roles</h4>
+            <span class="when">Earlier</span>
+          </div>
+          <div class="org">Rajni Garments (Bengaluru) · Megamart (Barmer)</div>
           <ul>
-            <li>Created a set of team avatars / profile images for a cryptocurrency team on Telegram, in one consistent style for the whole team.</li>
-            <li>All work done entirely through AI — every avatar AI-generated by me.</li>
-          </ul>
-        </div>
-        <div class="job">
-          <span class="when">2023 — 2025</span>
-          <h4>Freelance Pinterest Marketer &amp; Digital Designer</h4>
-          <div class="org">Self-Employed · Remote · International Clients</div>
-          <ul>
-            <li>Created graphic designs and fantasy gaming visuals for international clients — world maps, characters and scenes.</li>
-            <li>Managed Pinterest accounts, boards and pins; wrote titles, descriptions and content calendars.</li>
-          </ul>
-        </div>
-        <div class="job">
-          <span class="when">EARLIER</span>
-          <h4>Operations &amp; Billing Roles</h4>
-          <div class="org">Rajni Garments, Bengaluru · Megamart, Barmer</div>
-          <ul>
-            <li>Warehouse operations, order processing and dispatch; billing and stock management with Tally and data entry.</li>
-            <li>At Rajni Garments, also helped the brand digitally alongside the warehouse work — helped create the nightwear (nighty) product catalogue when the business started, and made story images and videos for social media; two of those videos were posted on the main account and are embedded in the portfolio above.</li>
+            <li><b>Operations:</b> Managed billing, dispatch, and stock control using Tally and MS Excel.</li>
+            <li><b>Digital Launch:</b> Built Rajni Garments' nightwear catalogue, story creatives, and promotional Instagram reels.</li>
           </ul>
         </div>
       </div>
+
       <div>
-        <div class="panel reveal" style="margin-bottom:20px">
+        <div class="panel" style="margin-bottom:20px">
           <h3>Skills &amp; Tools</h3>
           <div class="skill-group">
             <h4>AI &amp; Video</h4>
@@ -786,25 +990,26 @@
             </div>
           </div>
           <div class="skill-group">
-            <h4>Marketing &amp; Platforms</h4>
+            <h4>Marketing &amp; Growth</h4>
             <div class="chips">
               <span class="chip">Social Media Management</span><span class="chip">Pinterest Marketing</span><span class="chip">Meta Ads</span><span class="chip">SEO Basics</span><span class="chip">Google Analytics (GA4)</span><span class="chip">Content Strategy</span>
             </div>
           </div>
           <div class="skill-group">
-            <h4>Tech</h4>
+            <h4>Tech &amp; Web</h4>
             <div class="chips">
               <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">Python</span><span class="chip">GitHub</span><span class="chip">Shopify</span><span class="chip">Google Workspace</span><span class="chip">MS Excel</span>
             </div>
           </div>
         </div>
-        <div class="panel reveal">
-          <h3>Quick Facts</h3>
-          <div class="fact"><b>Education</b>B.Sc. Biology — Jai Narain Vyas University (JNVU), Jodhpur, 2023. Self-taught in AI tools, design, video editing and web development through daily practical work since 2023.</div>
-          <div class="fact"><b>Languages</b>Hindi — Native · English — Upper Intermediate (B2) · Marwadi — Native</div>
-          <div class="fact"><b>Location</b>Santhoo, Jalore, Rajasthan — relocating to Ahmedabad for this role</div>
-          <div class="fact"><b>Availability</b>Full-time, on-site in Ahmedabad · Can join at short notice · Own laptop</div>
-          <div class="fact"><b>Best suited for</b>AI Video Creator · Social Media Video Creator · UGC Creator · Content Creator</div>
+
+        <div class="panel">
+          <h3>Candidate Snapshot</h3>
+          <div class="fact"><b>Education</b>B.Sc. Biology — Jai Narain Vyas University (JNVU), Jodhpur (2023)</div>
+          <div class="fact"><b>Languages</b>Hindi (Native) · English (Upper Intermediate B2) · Marwadi (Native)</div>
+          <div class="fact"><b>Location</b>Santhoo, Jalore, Rajasthan — relocating to Ahmedabad</div>
+          <div class="fact"><b>Availability</b>Full-time, on-site in Ahmedabad · Short notice · Own laptop</div>
+          <div class="fact"><b>Target Roles</b>AI Video Creator · Social Media Video Creator · UGC Creator · Content Creator</div>
         </div>
       </div>
     </div>
@@ -814,25 +1019,25 @@
 <!-- ================= WHY ================= -->
 <section id="why">
   <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="gold-rule"></div>
-      <h2>Why I Fit This Role</h2>
+    <div class="sec-head">
+      <span class="sec-kicker">Value Proposition</span>
+      <h2>Why I Fit Your Team</h2>
     </div>
     <div class="why-grid">
-      <article class="why reveal">
+      <article class="why">
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
         <h3>AI-First, Every Day</h3>
-        <p>AI video and image tools are my daily work, not a side skill — prompts written and tested every day, outputs compared across tools, and only the best results published. Your videos get that same quality check.</p>
+        <p>AI video and image tools are my daily workflow — prompts tested across models, outputs quality-checked by hand, and only polished work published.</p>
       </article>
-      <article class="why reveal">
+      <article class="why">
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
         <h3>Ready for Ahmedabad</h3>
-        <p>I am applying specifically for on-site work in Ahmedabad and will relocate. Native Hindi plus working English means scripts and voiceovers that connect with local as well as wider audiences.</p>
+        <p>Applying specifically for on-site roles in Ahmedabad with immediate relocation readiness. Bilingual Hindi + English scripts connect with local and global audiences.</p>
       </article>
-      <article class="why reveal">
+      <article class="why">
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
-        <h3>Fast Turnaround</h3>
-        <p>One person for the full pipeline — script, AI generation, editing, captions, poster and posting. A new video can go from idea to published reel without waiting on three different people.</p>
+        <h3>One-Person Video Pipeline</h3>
+        <p>Script, AI generation, editing, captions, thumbnail, and publishing under one roof — moving from brief to live reel without multi-team delays.</p>
       </article>
     </div>
   </div>
@@ -840,23 +1045,35 @@
 
 <!-- ================= CONTACT ================= -->
 <div class="wrap">
-  <div class="contact-band reveal" id="contact">
-    <h2>Let’s Talk About the Role</h2>
-    <p>I’d be glad to create a sample video for your brand or project as a trial — that will show my work better than any resume. Call, WhatsApp or email me anytime.</p>
-    <div class="contact-actions">
-      <a class="btn btn-gold" href="tel:+919521673127">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-        Call +91 95216 73127
-      </a>
-      <a class="btn btn-ghost" href="https://wa.me/919521673127?text=Hi%20Areef%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20the%20AI%20video%20role." target="_blank" rel="noopener">WhatsApp</a>
-      <button class="btn btn-ghost" type="button" id="copyEmail">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-        <span id="copyEmailLabel">Copy Email</span>
-      </button>
+  <div class="contact-band" id="contact">
+    <div>
+      <h2>Let’s Talk About the Role</h2>
+      <p>Happy to create a quick sample AI video for your brand as a trial — it shows my speed and quality better than any resume. Reach out anytime.</p>
+      <div class="contact-actions">
+        <a class="btn btn-gold" href="tel:+919521673127">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call Now
+        </a>
+        <a class="btn btn-outline-light" href="https://wa.me/919521673127?text=Hi%20Areef%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20the%20AI%20video%20role." target="_blank" rel="noopener">WhatsApp</a>
+        <button class="btn btn-ghost" type="button" id="copyEmail">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          <span id="copyEmailLabel">Copy Email</span>
+        </button>
+      </div>
     </div>
-    <div class="contact-lines">
-      <a href="mailto:jojobusiness0101@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg> jojobusiness0101@gmail.com</a>
-      <a href="https://jojosblocks.online" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg> jojosblocks.online</a>
+    <div class="contact-cards">
+      <a class="c-card" href="tel:+919521673127">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <div><small>Phone / WhatsApp</small><b>+91 95216 73127</b></div>
+      </a>
+      <a class="c-card" href="mailto:jojobusiness0101@gmail.com">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+        <div><small>Email</small><b>jojobusiness0101@gmail.com</b></div>
+      </a>
+      <a class="c-card" href="https://jojosblocks.online" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        <div><small>Main Website</small><b>jojosblocks.online</b></div>
+      </a>
     </div>
   </div>
 </div>
@@ -865,7 +1082,7 @@
 <footer>
   <div class="wrap">
     <span>© 2026 Areef · AI Video Creator · AI Coding</span>
-    <span>Rajasthan, India · Available on-site in Ahmedabad</span>
+    <span>Rajasthan, India · Available on-site in Ahmedabad · <a class="top-link" href="#top">Back to top ↑</a></span>
   </div>
 </footer>
 
@@ -876,9 +1093,19 @@
 
 <script>
 (function(){
-  // Portfolio tabs — the page opens on AI Video & UGC, since this portfolio leads with
-  // video creation work. Each card belongs to exactly one tab (its data-cat), so a tab
-  // shows only its own cards; "all" shows every card in page order.
+  // Theme toggle
+  var themeBtn = document.getElementById('themeToggle');
+  if(themeBtn){
+    themeBtn.addEventListener('click', function(){
+      var root = document.documentElement;
+      var current = root.getAttribute('data-theme');
+      var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      var next = (current === 'dark' || (!current && prefersDark)) ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+    });
+  }
+
+  // Portfolio tabs
   var btns = document.querySelectorAll('.fbtn');
   var cards = document.querySelectorAll('.work');
   function applyFilter(f){
@@ -890,12 +1117,9 @@
       c.classList.remove('work-span');
       if(show && !c.classList.contains('work-wide')) halfVisible.push(c);
     });
-    // an odd count of half-width cards would strand the last one beside an
-    // empty cell — let it take the full row so the grid stays balanced
     if(halfVisible.length % 2 === 1){
       halfVisible[halfVisible.length-1].classList.add('work-span');
     }
-    // let the embedded 3D viewer re-measure now that card visibility changed
     setTimeout(function(){ window.dispatchEvent(new Event('resize')); }, 60);
   }
   applyFilter('video');
@@ -906,6 +1130,24 @@
       applyFilter(b.getAttribute('data-filter'));
     });
   });
+
+  // Active nav link highlight on scroll
+  var navLinks = document.querySelectorAll('.navlinks a');
+  var targets = ['services','work','resume','contact'].map(function(id){ return document.getElementById(id); }).filter(Boolean);
+  if('IntersectionObserver' in window && targets.length){
+    var navObs = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id = entry.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, { rootMargin: '-35% 0px -55% 0px' });
+    targets.forEach(function(t){ navObs.observe(t); });
+  }
+
   // Copy email
   var copyBtn = document.getElementById('copyEmail');
   var label = document.getElementById('copyEmailLabel');
@@ -937,17 +1179,13 @@
   function showFallback(){ if(fallbackEl) fallbackEl.classList.add('show'); }
   if(!mount){ return; }
   if(typeof THREE === 'undefined'){ showFallback(); return; }
-  // Lazy-start the heavy 3D scene only when the card nears the viewport, so the page itself loads fast.
   var ihStarted = false;
   function ihStart(){
     if(ihStarted) return; ihStarted = true;
     initIH3D();
   }
   function initIH3D(){
-
   var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  // deterministic pseudo-random so the world layout is the same on every load
   function mulberry32(a){ return function(){ a|=0; a = a + 0x6D2B79F5 | 0; var t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
   var rand = mulberry32(20261210);
   function rr(a,b){ return a + rand()*(b-a); }
@@ -991,7 +1229,6 @@
     try { scene.environment = pmrem.fromScene(new THREE.RoomEnvironment(), 0.04).texture; } catch(e){}
   }
 
-  // ---------- materials ----------
   function std(color, rough, flat){
     return new THREE.MeshStandardMaterial({ color:color, roughness:(rough==null?0.95:rough), metalness:0.02, flatShading:!!flat });
   }
@@ -1032,7 +1269,6 @@
     (parent||scene).add(m); return m;
   }
 
-  // ---------- ground ----------
   var ground = new THREE.Mesh(new THREE.CircleGeometry(430, 56), M.ground);
   ground.rotation.x = -Math.PI/2; ground.receiveShadow = true;
   scene.add(ground);
@@ -1040,7 +1276,6 @@
   outer.rotation.x = -Math.PI/2; outer.position.y = -0.4;
   scene.add(outer);
 
-  // ---------- North Ridge & High Iron Peaks ----------
   var ridge = new THREE.Group(); scene.add(ridge);
   var peaks = [ [-215,74],[-150,92],[-78,64],[0,102],[82,70],[155,95],[222,66] ];
   peaks.forEach(function(p){
@@ -1056,23 +1291,20 @@
     cap.rotation.y = cone.rotation.y;
     ridge.add(cap);
   });
-  // side hills
   [[-300,-40,26],[305,-20,30],[-285,120,20],[295,130,22]].forEach(function(h){
     var c = new THREE.Mesh(new THREE.ConeGeometry(h[2]*1.5, h[2], 6), std(0x707a52,1,true));
     c.position.set(h[0], h[2]/2 - 1, h[1]); c.castShadow = true; ridge.add(c);
   });
 
-  // ---------- Ironhelm — forge-crowned city ----------
   var IRON = new THREE.Vector3(-72, 0, -42);
   var iron = new THREE.Group(); iron.position.copy(IRON); scene.add(iron);
-  cyl(56, 58, 1.4, 48, M.dirt, 0, 0.7, 0, iron);            // outer dirt ring
-  cyl(48, 48, 2.4, 48, M.darkEarth, 0, 1.2, 0, iron);       // city base
-  cyl(13, 13, 2.7, 32, M.plaza, 0, 1.35, 0, iron);          // Anvil Plaza
-  // ring wall with gate towers
+  cyl(56, 58, 1.4, 48, M.dirt, 0, 0.7, 0, iron);
+  cyl(48, 48, 2.4, 48, M.darkEarth, 0, 1.2, 0, iron);
+  cyl(13, 13, 2.7, 32, M.plaza, 0, 1.35, 0, iron);
   var wallSegs = 44;
   for(var i=0;i<wallSegs;i++){
     var a = (i/wallSegs)*Math.PI*2;
-    if(Math.abs(Math.sin(a)) < 0.06) continue;              // gate gaps N/S
+    if(Math.abs(Math.sin(a)) < 0.06) continue;
     var seg = box(7.6, 7, 3.2, M.wall, Math.cos(a)*44.5, 5.9, Math.sin(a)*44.5, -a + Math.PI/2, iron);
     seg.castShadow = true;
   }
@@ -1081,7 +1313,6 @@
     var capT = new THREE.Mesh(new THREE.ConeGeometry(4.4, 3.6, 8), M.roof);
     capT.position.set(g[0], 16.2, g[1]); capT.castShadow = true; iron.add(capT);
   });
-  // buildings in rings — the 10 districts
   var stoneMats = [M.stone, M.stone2, M.stone3];
   for(var ring=0; ring<4; ring++){
     var rad = 19 + ring*7.5, count = 10 + ring*5;
@@ -1091,7 +1322,6 @@
       box(rr(3.4,5.6), h, rr(3.4,5.6), stoneMats[(j+ring)%3], Math.cos(ang)*rad, 2.4 + h/2, Math.sin(ang)*rad, rr(0,Math.PI), iron);
     }
   }
-  // the Great Forge — centre tower, chimney and living flame
   cyl(7.5, 9, 9, 10, M.stone2, 0, 6.9, 0, iron);
   box(7, 15, 7, M.stone, 0, 12, 0, Math.PI/4, iron);
   cyl(1.7, 2.3, 9, 8, M.stone2, 0, 23.5, 0, iron);
@@ -1102,7 +1332,6 @@
   var forgeLight = new THREE.PointLight(0xff8a2a, 900, 130, 1.9);
   forgeLight.position.set(0, 31, 0); iron.add(forgeLight);
 
-  // ---------- Forest Belt ----------
   var FOREST = new THREE.Vector3(88, 0, 78);
   var forest = new THREE.Group(); forest.position.copy(FOREST); scene.add(forest);
   box(98, 1.6, 98, M.forestFloor, 0, 0.8, 0, 0, forest).receiveShadow = true;
@@ -1112,7 +1341,6 @@
   var stream = new THREE.Mesh(new THREE.PlaneGeometry(52, 4.6), M.water);
   stream.rotation.x = -Math.PI/2; stream.rotation.z = 0.5;
   stream.position.set(pondPos.x - 22, 1.68, pondPos.y + 12); forest.add(stream);
-  // instanced pines and oaks
   function makeTrees(count, coneR, coneH, mat){
     var geo = new THREE.ConeGeometry(coneR, coneH, 7);
     var inst = new THREE.InstancedMesh(geo, mat, count);
@@ -1137,14 +1365,12 @@
   }
   makeTrees(170, 2.1, 7.5, M.pine);
   makeTrees(80, 2.7, 5.4, M.oak);
-  // ranger lodges
   [[-30,-26],[-22,30],[30,-32]].forEach(function(l){
     box(7, 4, 5.5, M.wood, l[0], 3.6, l[1], rr(-0.3,0.3), forest);
     var roof = new THREE.Mesh(new THREE.ConeGeometry(5.6, 3, 4), M.roof);
     roof.position.set(l[0], 7.1, l[1]); roof.rotation.y = Math.PI/4 + rr(-0.3,0.3); roof.castShadow = true; forest.add(roof);
   });
 
-  // ---------- Cavetown ----------
   var CAVE = new THREE.Vector3(-168, 0, 62);
   var cave = new THREE.Group(); cave.position.copy(CAVE); scene.add(cave);
   var dome = new THREE.Mesh(new THREE.SphereGeometry(30, 20, 12, 0, Math.PI*2, 0, Math.PI/2), M.rock);
@@ -1153,18 +1379,15 @@
   mouth.position.set(0, 0.4, 29.4); mouth.rotation.x = 0.06; cave.add(mouth);
   var caveLight = new THREE.PointLight(0xffa64d, 260, 46, 1.8);
   caveLight.position.set(0, 6, 26); cave.add(caveLight);
-  // market stalls and houses on the plaza in front
   [[-14,36],[0,40],[14,36],[-24,30],[24,30]].forEach(function(s, idx){
     box(4.6, 2.8, 3.6, idx%2 ? M.wood : M.stone3, s[0], 1.4, s[1], rr(-0.4,0.4), cave);
     var awn = box(5.6, 0.35, 4.6, idx%2 ? M.roof : std(0x9a4a3a,0.95,true), s[0], 3.4, s[1], rr(-0.4,0.4), cave);
     awn.rotation.z = 0.1;
   });
-  // plank bridge over the stream strip
   var cstream = new THREE.Mesh(new THREE.PlaneGeometry(90, 5), M.water);
   cstream.rotation.x = -Math.PI/2; cstream.position.set(0, 0.25, 52); cave.add(cstream);
   for(var bIdx=0;bIdx<6;bIdx++){ box(2.1, 0.35, 7, M.wood, -6 + bIdx*2.4, 0.7, 52, 0, cave); }
 
-  // ---------- Rustflow Town & Valley ----------
   var RUST = new THREE.Vector3(158, 0, -52);
   var rust = new THREE.Group(); rust.position.copy(RUST); scene.add(rust);
   cyl(44, 46, 1.2, 36, M.dirt, 0, 0.6, 0, rust);
@@ -1177,20 +1400,17 @@
     cyl(1.6, 2.2, 19, 10, M.stone2, s[0], 10.5, s[1], rust);
     stackTips.push(new THREE.Vector3(RUST.x + s[0], 20.5, RUST.z + s[1]));
   });
-  // foundry with glowing mouth
   box(12, 6, 9, M.stone2, 0, 3.6, 0, 0.3, rust);
   var foundryGlow = new THREE.Mesh(new THREE.PlaneGeometry(4.5, 3), new THREE.MeshBasicMaterial({ color:0xff9a3d }));
   foundryGlow.position.set(0, 2.6, 4.6); foundryGlow.rotation.y = 0.3; rust.add(foundryGlow);
   var rustLight = new THREE.PointLight(0xff8a2a, 200, 40, 1.8);
   rustLight.position.set(0, 4, 7); rust.add(rustLight);
-  // watermill by the river
   var rstream = new THREE.Mesh(new THREE.PlaneGeometry(120, 6), M.water);
   rstream.rotation.x = -Math.PI/2; rstream.rotation.z = -0.35; rstream.position.set(6, 0.3, 40); rust.add(rstream);
   box(7, 6, 6, M.wood, -8, 3.6, 34, -0.35, rust);
   var wheel = new THREE.Mesh(new THREE.TorusGeometry(3.4, 0.5, 8, 18), M.wood);
   wheel.position.set(-3.4, 3.4, 36.5); wheel.rotation.y = Math.PI/2 - 0.35; wheel.castShadow = true; rust.add(wheel);
 
-  // ---------- roads ----------
   function road(x1, z1, x2, z2, w){
     var dx = x2-x1, dz = z2-z1, len = Math.sqrt(dx*dx + dz*dz);
     var p = new THREE.Mesh(new THREE.PlaneGeometry(len, w), M.road);
@@ -1201,7 +1421,6 @@
   road(IRON.x + 40, IRON.z - 6, RUST.x - 38, RUST.z + 4, 5.5);
   road(IRON.x - 30, IRON.z + 26, CAVE.x + 26, CAVE.z - 8, 5);
 
-  // scattered trees across the region
   var scatter = new THREE.InstancedMesh(new THREE.ConeGeometry(2, 6.5, 7), M.pine, 130);
   scatter.castShadow = true;
   var sd = new THREE.Object3D(); var sPlaced = 0, sGuard = 0;
@@ -1220,7 +1439,6 @@
   }
   scatter.count = sPlaced; scene.add(scatter);
 
-  // ---------- smoke (forge chimney + rustflow stacks) ----------
   function makeSmoke(origin, n, spread, rise){
     var pos = new Float32Array(n*3); var seeds = [];
     for(var k=0;k<n;k++){ seeds.push(rand()); }
@@ -1252,7 +1470,6 @@
     makeSmoke(stackTips[2], 14, 1.6, 22)
   ];
 
-  // ---------- labels ----------
   var labelGroup = new THREE.Group(); scene.add(labelGroup);
   function makeLabel(text, x, y, z, gold, small){
     var fs = 46, pad = 26;
@@ -1292,7 +1509,6 @@
   makeLabel('RUSTFLOW TOWN', RUST.x, 30, RUST.z - 6, false);
   makeLabel('NORTH RIDGE', 0, 118, -185, false);
 
-  // ---------- controls ----------
   var controls = null;
   if(THREE.OrbitControls){
     controls = new THREE.OrbitControls(camera, renderer.domElement);
@@ -1301,14 +1517,9 @@
     controls.minDistance = 16; controls.maxDistance = 560;
     controls.target.set(0, 6, 10);
     controls.autoRotate = !reduced; controls.autoRotateSpeed = 0.55;
-    // The mouse wheel belongs to the page, not the model: stop wheel events in
-    // the capture phase, before OrbitControls (listening on the canvas) can see
-    // them and hijack the scroll. Zoom still works via pinch and the Zoom
-    // buttons; the page itself scrolls normally over the viewer.
     mount.addEventListener('wheel', function(e){ e.stopPropagation(); }, true);
   }
 
-  // ---------- camera flights ----------
   var VIEWS = {
     overview: { pos:[30, 185, 305], tgt:[0, 6, 10] },
     ironhelm: { pos:[IRON.x + 66, 62, IRON.z + 96], tgt:[IRON.x, 10, IRON.z] },
@@ -1328,7 +1539,6 @@
   }
   function easeInOut(t){ return t < 0.5 ? 4*t*t*t : 1 - Math.pow(-2*t + 2, 3)/2; }
 
-  // ---------- UI wiring ----------
   var viewBtns = Array.prototype.slice.call(document.querySelectorAll('.ih3d-btn[data-view]'));
   var flyBtn = document.getElementById('ihFly');
   var labelsBtn = document.getElementById('ihLabels');
@@ -1362,8 +1572,6 @@
     setPressed(labelsBtn, on); labelGroup.visible = on;
   });
   if(spinBtn){ setPressed(spinBtn, spinOn); spinBtn.addEventListener('click', function(){ stopFly(); setSpin(!spinOn); }); }
-  // Zoom buttons — the mouse-wheel no longer zooms (it scrolls the page), so
-  // mouse users zoom here; touch users can still pinch.
   var zoomInBtn = document.getElementById('ihZoomIn');
   var zoomOutBtn = document.getElementById('ihZoomOut');
   function ihZoom(factor){
@@ -1390,14 +1598,11 @@
     dusk = !dusk; setPressed(duskBtn, dusk); applyMode();
   });
   if(controls) controls.addEventListener('start', function(){
-    // the moment the user grabs the model, auto-rotate lets go — otherwise the
-    // camera keeps drifting after a drag and can wander off into empty sky
     flight = null;
     if(spinOn) setSpin(false);
   });
   renderer.domElement.addEventListener('pointerdown', function(){ if(flying) stopFly(); });
 
-  // ---------- sizing / visibility ----------
   var lastW = 0, lastH = 0;
   function resize(){
     var w = mount.clientWidth, h = mount.clientHeight;
@@ -1414,7 +1619,6 @@
     new IntersectionObserver(function(es){ visible = es[0].isIntersecting; }, { rootMargin:'200px' }).observe(mount);
   }
 
-  // ---------- render loop ----------
   var clock = new THREE.Clock();
   var flyAngle = Math.atan2(camera.position.z, camera.position.x);
   function animate(){
@@ -1422,7 +1626,6 @@
     var dt = Math.min(clock.getDelta(), 0.05);
     var t = clock.elapsedTime;
     try {
-      // forge flame flicker
       var f = 1 + Math.sin(t*11)*0.1 + Math.sin(t*23 + 1.7)*0.06;
       flame.scale.set(f, 0.92 + Math.sin(t*9)*0.14, f);
       flameCore.scale.set(f, 0.95 + Math.cos(t*13)*0.12, f);
@@ -1458,9 +1661,7 @@
     var ihObs = new IntersectionObserver(function(es){ if(es[0].isIntersecting){ ihStart(); ihObs.disconnect(); } }, { rootMargin:'600px' });
     ihObs.observe(mount);
   } else { ihStart(); }
-  // If the reader taps a viewer control first, start the model right away.
   Array.prototype.forEach.call(document.querySelectorAll('.ih3d-btn'), function(b){ b.addEventListener('click', ihStart); });
-  // Fallback: if the card is already near the screen once the page has loaded, start then too.
   window.addEventListener('load', function(){ var r = mount.getBoundingClientRect(); if(r.top < window.innerHeight + 600 && r.bottom > -600) ihStart(); });
 })();
 </script>
