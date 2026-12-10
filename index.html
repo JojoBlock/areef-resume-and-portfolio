@@ -128,6 +128,14 @@
   @media (prefers-color-scheme: dark){ html:not([data-theme="light"]) .btn-navy{background:var(--gold-bright); color:#1e1502} }
   html[data-theme="dark"] .btn-gold{background:var(--gold-bright); color:#1e1502}
   @media (prefers-color-scheme: dark){ html:not([data-theme="light"]) .btn-gold{background:var(--gold-bright); color:#1e1502} }
+  .btn-outline{background:transparent; color:var(--navy); border-color:var(--navy)}
+  .btn-outline:hover{background:var(--surface-2)}
+  html[data-theme="dark"] .btn-outline{color:var(--gold-bright); border-color:var(--gold-bright)}
+  @media (prefers-color-scheme: dark){ html:not([data-theme="light"]) .btn-outline{color:var(--gold-bright); border-color:var(--gold-bright)} }
+  .btn-sm{min-height:40px; padding:8px 16px; font-size:.88rem}
+  .btn-sm svg{width:15px; height:15px}
+  .work a.btn{margin-top:10px}
+  .hit a.btn{margin-top:auto}
   .hero-meta{display:flex; flex-wrap:wrap; gap:10px 20px; margin-top:22px; color:#b4c6de; font-size:.87rem; font-weight:600}
   .hero-meta span{display:inline-flex; align-items:center; gap:7px}
   .hero-meta svg{width:15px; height:15px; color:var(--gold-bright); flex:none}
@@ -220,9 +228,6 @@
   .pill b{color:var(--navy)}
   html[data-theme="dark"] .pill b{color:var(--gold-bright)}
   @media (prefers-color-scheme: dark){ html:not([data-theme="light"]) .pill b{color:var(--gold-bright)} }
-  .work a.ext{font-weight:800; text-decoration:none; display:inline-flex; align-items:center; gap:6px; margin-top:8px; font-size:.91rem}
-  .work a.ext:hover{text-decoration:underline}
-  .work a.ext svg{width:15px; height:15px; flex:none}
   .work-span{grid-column:1 / -1}
   .work-wide{grid-column:1 / -1}
 
@@ -231,8 +236,6 @@
   .embed-wrap{display:flex; flex-direction:column; gap:8px; width:100%; max-width:320px; margin:0 auto}
   .embed-card{position:relative; aspect-ratio:9/16; background:#09111d; border:1px solid var(--line); border-radius:14px; overflow:hidden}
   .embed-card video{position:absolute; inset:0; width:100%; height:100%; display:block; object-fit:contain; background:#09111d}
-  .embed-link{font-weight:700; font-size:.88rem; text-align:center; text-decoration:none; display:inline-flex; align-items:center; justify-content:center; gap:6px; min-height:36px}
-  .embed-link svg{width:14px; height:14px; flex:none}
 
   .reel-grid-3{grid-template-columns:repeat(3, minmax(0,300px))}
   .embed-cap{font-weight:800; font-size:.91rem; text-align:center; line-height:1.35}
@@ -271,7 +274,6 @@
   .hit .views small{font-family:"Manrope",sans-serif; font-size:.78rem; font-weight:800; letter-spacing:.06em; text-transform:uppercase; color:var(--muted)}
   .hit h4{margin:0; font-size:.98rem; font-weight:800; font-family:"Manrope",sans-serif; line-height:1.35}
   .hit .meta{color:var(--muted); font-size:.83rem; font-weight:600}
-  .hit a.ext{margin-top:auto; padding-top:6px}
   .hit-video{position:relative; aspect-ratio:9/16; max-height:460px; width:100%; max-width:300px; margin:0 auto 6px; background:#0a1526; border-radius:12px; overflow:hidden}
   .hit-video iframe{position:absolute; inset:0; width:100%; height:100%; border:0; display:block; background:transparent; z-index:2}
   .hit-video .fb-note{position:absolute; inset:0; z-index:1; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:18px; text-align:center; color:#b9cbe4; font-size:.82rem; font-weight:600; gap:6px}
@@ -587,13 +589,13 @@
               <div class="embed-card">
                 <video controls playsinline preload="metadata" poster="assets/image-04.jpg" src="assets/video-04.mp4" aria-label="Rajni Garments brand video — Reel 1, created by Areef"></video>
               </div>
-              <a class="embed-link" href="https://www.instagram.com/reel/Dcc0NdXirL2/" target="_blank" rel="noopener">Watch on Instagram <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+              <a class="btn btn-outline btn-sm" href="https://www.instagram.com/reel/Dcc0NdXirL2/" target="_blank" rel="noopener">Watch on Instagram <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
             </div>
             <div class="embed-wrap">
               <div class="embed-card">
                 <video controls playsinline preload="metadata" poster="assets/image-05.jpg" src="assets/video-05.mp4" aria-label="Rajni Garments brand video — Reel 2, created by Areef"></video>
               </div>
-              <a class="embed-link" href="https://www.instagram.com/reel/DdCC_ryyk-e/" target="_blank" rel="noopener">Watch on Instagram <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+              <a class="btn btn-outline btn-sm" href="https://www.instagram.com/reel/DdCC_ryyk-e/" target="_blank" rel="noopener">Watch on Instagram <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
             </div>
           </div>
           <div class="result">
@@ -630,7 +632,7 @@
                 <video controls playsinline preload="metadata" poster="assets/image-03.jpg" src="assets/video-03.mp4" aria-label="Christmas Coloring and Activity Book — 28-second animated commercial film created by Areef"></video>
               </div>
               <div class="embed-cap">Christmas Coloring Book — 28s Animated Film</div>
-              <a class="embed-link" href="https://a.co/d/0dZonTO7" target="_blank" rel="noopener">See the book on Amazon <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+              <a class="btn btn-outline btn-sm" href="https://a.co/d/0dZonTO7" target="_blank" rel="noopener">See the book on Amazon <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
             </div>
           </div>
           <div class="result">
@@ -658,7 +660,7 @@
             <span class="pill"><b>Workflow:</b> Script · Film · Edit · Captions</span>
             <span class="pill">Instagram · TikTok · Shorts · Facebook · X</span>
           </div>
-          <a class="ext" href="https://www.repz.app/" target="_blank" rel="noopener">Visit the Repz app — repz.app <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+          <a class="btn btn-outline btn-sm" href="https://www.repz.app/" target="_blank" rel="noopener">Visit the Repz app — repz.app <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
         </div>
       </article>
 
@@ -686,7 +688,7 @@
               <div class="views">79,239 <small>views</small></div>
               <h4>Borrow vs Lend: Stop Making This Common English Mistake</h4>
               <div class="meta">972 reactions · 55 shares · 1 Oct 2026</div>
-              <a class="ext" href="https://facebook.com/reel/1641395173996127/" target="_blank" rel="noopener">Watch on Facebook <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+              <a class="btn btn-outline btn-sm" href="https://facebook.com/reel/1641395173996127/" target="_blank" rel="noopener">Watch on Facebook <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
             </div>
             <div class="hit">
               <div class="hit-video">
@@ -696,7 +698,7 @@
               <div class="views">51,614 <small>views</small></div>
               <h4>ON AND OFF — Learn This Everyday English Phrase with Maya &amp; Alex</h4>
               <div class="meta">1,142 reactions · 147 shares · 29 Oct 2026</div>
-              <a class="ext" href="https://facebook.com/reel/1442025214560913/" target="_blank" rel="noopener">Watch on Facebook <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+              <a class="btn btn-outline btn-sm" href="https://facebook.com/reel/1442025214560913/" target="_blank" rel="noopener">Watch on Facebook <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
             </div>
           </div>
         </div>
@@ -748,7 +750,7 @@
             <span class="pill"><b>Scale:</b> 5 locations in 3D</span>
             <span class="pill"><b>World:</b> Veriland · “The Keeper”</span>
           </div>
-          <a class="ext" href="https://muse.ai/s/ironhills-3d-world-xoc6xnvxtxanxkmw/6vyaiF6_m-39QAY0TW4tTMLWvr_t9bOw63Nzuln2giY" target="_blank" rel="noopener">Open full-size 3D world <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+          <a class="btn btn-outline btn-sm" href="https://muse.ai/s/ironhills-3d-world-xoc6xnvxtxanxkmw/6vyaiF6_m-39QAY0TW4tTMLWvr_t9bOw63Nzuln2giY" target="_blank" rel="noopener">Open full-size 3D world <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
         </div>
       </article>
 
@@ -766,7 +768,7 @@
             <span class="pill"><b>60+</b> free resources</span>
             <span class="pill"><b>30+</b> AI guides</span>
           </div>
-          <a class="ext" href="https://jojosblocks.online" target="_blank" rel="noopener">Visit jojosblocks.online <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+          <a class="btn btn-outline btn-sm" href="https://jojosblocks.online" target="_blank" rel="noopener">Visit jojosblocks.online <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
         </div>
       </article>
 
@@ -784,7 +786,7 @@
             <span class="pill">E-Commerce UI</span>
             <span class="pill">Responsive Design</span>
           </div>
-          <a class="ext" href="https://jojoblock.github.io/Yellow-Vibes/" target="_blank" rel="noopener">Visit Yellow Vibes <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+          <a class="btn btn-outline btn-sm" href="https://jojoblock.github.io/Yellow-Vibes/" target="_blank" rel="noopener">Visit Yellow Vibes <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
         </div>
       </article>
 
@@ -802,7 +804,7 @@
             <span class="pill"><b>5</b> instant games</span>
             <span class="pill">HTML / CSS / JS</span>
           </div>
-          <a class="ext" href="https://aarifjojo.github.io/JoJo-Games/" target="_blank" rel="noopener">Play JoJo Games <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+          <a class="btn btn-outline btn-sm" href="https://aarifjojo.github.io/JoJo-Games/" target="_blank" rel="noopener">Play JoJo Games <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
         </div>
       </article>
 
@@ -820,7 +822,7 @@
             <span class="pill">1-Click MP4</span>
             <span class="pill">Free Web Utility</span>
           </div>
-          <a class="ext" href="https://aarifjojo.github.io/pinterest-video-downloader/" target="_blank" rel="noopener">Open Tool <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+          <a class="btn btn-outline btn-sm" href="https://aarifjojo.github.io/pinterest-video-downloader/" target="_blank" rel="noopener">Open Tool <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
         </div>
       </article>
 
@@ -838,7 +840,7 @@
             <span class="pill">Class 6–10</span>
             <span class="pill">Coding &amp; Papers</span>
           </div>
-          <a class="ext" href="https://aarifjojo.github.io/JoJoClass/" target="_blank" rel="noopener">Visit JoJo Class <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+          <a class="btn btn-outline btn-sm" href="https://aarifjojo.github.io/JoJoClass/" target="_blank" rel="noopener">Visit JoJo Class <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
         </div>
       </article>
 
