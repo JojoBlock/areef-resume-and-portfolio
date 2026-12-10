@@ -190,6 +190,7 @@
   @media (prefers-color-scheme: dark){ html:not([data-theme="light"]) .fbtn[aria-pressed="true"]{background:var(--gold-bright); color:#1e1502; border-color:var(--gold-bright)} }
 
   .work-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:20px}
+  .work-group{grid-column:1/-1; font-size:1.12rem; font-weight:700; margin:16px 0 -6px}
   .work-grid .work-jojo img{aspect-ratio:40/21; object-fit:cover}
   .work{
     background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden;
@@ -559,16 +560,18 @@
     <div class="sec-head">
       <span class="sec-kicker">Selected Work</span>
       <h2>Featured Portfolio</h2>
-      <p>Browse by category — filter by AI Video &amp; UGC, Web Platforms, Tools, Interactive 3D, and Design.</p>
+      <p>Browse by category — filter by AI Video &amp; UGC, Web, Tools &amp; 3D, D&amp;D Work, and Telegram Work.</p>
     </div>
     <div class="filters" role="group" aria-label="Filter portfolio">
       <button class="fbtn" type="button" data-filter="video" aria-pressed="false">AI Video &amp; UGC <span class="cnt">(4)</span></button>
       <button class="fbtn" type="button" data-filter="web3d" aria-pressed="false">Web, Tools &amp; 3D <span class="cnt">(6)</span></button>
-      <button class="fbtn" type="button" data-filter="design" aria-pressed="false">Client Design Work <span class="cnt">(2)</span></button>
+      <button class="fbtn" type="button" data-filter="dnd" aria-pressed="false">D&amp;D Work <span class="cnt">(1)</span></button>
+      <button class="fbtn" type="button" data-filter="telegram" aria-pressed="false">Telegram Work <span class="cnt">(1)</span></button>
       <button class="fbtn" type="button" data-filter="all" aria-pressed="true">All Work <span class="cnt">(12)</span></button>
     </div>
 
     <div class="work-grid">
+      <h3 class="work-group" data-cat="video">AI Video &amp; UGC</h3>
       <!-- 1. Rajni Garments -->
       <article class="work work-wide" data-cat="video">
         <div class="work-body">
@@ -698,6 +701,7 @@
         </div>
       </article>
 
+      <h3 class="work-group" data-cat="web3d">Web, Tools &amp; 3D</h3>
       <!-- 5. Ironhills 3D -->
       <article class="work work-wide work-ironhills" id="ironhills" data-cat="web3d">
         <div class="work-body">
@@ -837,16 +841,17 @@
         </div>
       </article>
 
+      <h3 class="work-group" data-cat="dnd">D&amp;D Work</h3>
       <!-- 11. D&D Visuals -->
-      <article class="work" data-cat="design">
+      <article class="work" data-cat="dnd">
         <img src="assets/image-15.webp" alt="Fantasy D&D character and castle scene illustration" loading="lazy" />
         <div class="work-body">
           <div class="work-head">
             <span class="kicker">Freelance · 2024</span>
-            <span class="work-badge">Retainer Client</span> <span class="work-badge live-badge"><span class="live-dot"></span>Ongoing</span>
+            <span class="work-badge">Retainer Client</span>
           </div>
           <h3>D&amp;D Images &amp; Visuals — for Luke</h3>
-          <p>Ongoing AI-generated Dungeons &amp; Dragons characters, scenes, and game visuals delivered to client briefs (representative illustration shown).</p>
+          <p>AI-generated Dungeons &amp; Dragons characters, scenes, and game visuals delivered to client briefs (representative illustration shown).</p>
           <div class="result">
             <span class="pill"><b>CAD $200</b> / 2 weeks</span>
             <span class="pill">100% AI-Generated</span>
@@ -855,8 +860,9 @@
         </div>
       </article>
 
+      <h3 class="work-group" data-cat="telegram">Telegram Work</h3>
       <!-- 12. Crypto Avatars -->
-      <article class="work" data-cat="design">
+      <article class="work" data-cat="telegram">
         <img src="assets/image-16.webp" alt="Consistent style set of circular crypto team avatars" loading="lazy" />
         <div class="work-body">
           <div class="work-head">
@@ -1126,6 +1132,11 @@
       c.classList.remove('work-span');
       if(show && !c.classList.contains('work-wide')) halfVisible.push(c);
     });
+    var groups = document.querySelectorAll('.work-group');
+    groups.forEach(function(g){
+      var gc = g.getAttribute('data-cat');
+      g.style.display = (f==='all' || gc===f) ? '' : 'none';
+    });
     if(halfVisible.length % 2 === 1){
       halfVisible[halfVisible.length-1].classList.add('work-span');
     }
@@ -1134,7 +1145,7 @@
   applyFilter('all');
   // Keep tab counts honest — count the real cards per category
   function refreshCounts(){
-    var counts = {video:0, web3d:0, design:0};
+    var counts = {video:0, web3d:0, dnd:0, telegram:0};
     cards.forEach(function(c){
       (c.getAttribute('data-cat')||'').split(' ').forEach(function(k){ if(counts[k]!=null) counts[k]++; });
     });
