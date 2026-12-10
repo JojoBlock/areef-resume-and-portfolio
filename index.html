@@ -127,19 +127,8 @@
   .fbtn[aria-pressed="true"]{background:var(--navy); color:#fff; border-color:var(--navy)}
   @media (prefers-color-scheme: dark){ .fbtn[aria-pressed="true"]{background:var(--gold-bright); color:#231a04; border-color:var(--gold-bright)} }
   .work-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:20px}
-  /* JoJo's Blocks (my main site) and Travis / Ironhills sit right after the lead video card — so both current-work projects are seen in the default view, not buried under a filter */
-  .work-grid .work{order:4}
-  .work-grid .work:first-child{order:1}
-  .work-grid .work-jojo{order:2}
-  .work-grid .work-ironhills{order:3}
-  /* Yellow Vibes is the customer-facing example — pinned visible in every view, listed after the video work */
-  .work-grid .work-yellow{order:5}
-  /* JoJo Games — my browser-games site, pinned visible in every view right after Yellow Vibes */
-  .work-grid .work-games{order:6}
-  /* Pinterest Video Downloader — my free tool site, pinned visible in every view right after JoJo Games */
-  .work-grid .work-pinterest{order:7}
-  /* JoJo Class — my education platform, pinned visible in every view right after Pinterest Downloader */
-  .work-grid .work-class{order:8}
+  /* Cards display in DOM order: Rajni Garments, my personal ad films, current work
+     (Repz, Maya, Ironhills), then my sites, then D&D Images and Crypto Team Avatars */
   /* the JoJo's Blocks cover is the 1200×630 Pinterest cover — shown at its own ratio, not cropped */
   .work-grid .work-jojo img{aspect-ratio:40/21; object-fit:cover}
   .work{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; display:flex; flex-direction:column}
@@ -394,6 +383,31 @@
     <div class="work-grid">
       <article class="work work-wide reveal" data-cat="video">
         <div class="work-body">
+          <span class="kicker">Brand Work · Rajni Garments</span>
+          <h3>Rajni Garments — Videos &amp; Catalogue</h3>
+          <p>I helped Rajni Garments digitally — nightwear catalogue, story images and videos. These two reels ran on their main account.</p>
+          <div class="reel-grid">
+            <div class="embed-wrap">
+              <div class="embed-card">
+                <video controls playsinline preload="metadata" poster="assets/image-04.jpg" src="assets/video-04.mp4" aria-label="Rajni Garments brand video — Reel 1, created by Areef"></video>
+              </div>
+              <a class="embed-link" href="https://www.instagram.com/reel/Dcc0NdXirL2/" target="_blank" rel="noopener">Watch on Instagram <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+            </div>
+            <div class="embed-wrap">
+              <div class="embed-card">
+                <video controls playsinline preload="metadata" poster="assets/image-05.jpg" src="assets/video-05.mp4" aria-label="Rajni Garments brand video — Reel 2, created by Areef"></video>
+              </div>
+              <a class="embed-link" href="https://www.instagram.com/reel/DdCC_ryyk-e/" target="_blank" rel="noopener">Watch on Instagram <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+            </div>
+          </div>
+          <div class="result">
+            <span class="pill">Nightwear catalogue</span>
+            <span class="pill">Story images &amp; videos</span>
+          </div>
+        </div>
+      </article>
+      <article class="work work-wide reveal" data-cat="video">
+        <div class="work-body">
           <span class="kicker">My Own Commercial Ads · Watch Them Play</span>
           <h3>My Personal Ad Films — Begin Again &amp; Christmas Book</h3>
           <p>Three ad films I made for my own books — concept, AI generation, animation, voiceover and edit, all by me. Press play to watch.</p>
@@ -421,31 +435,6 @@
           <div class="result">
             <span class="pill">Begin Again paperback on Amazon — $21.99</span>
             <span class="pill">Christmas book on Amazon — $10.99</span>
-          </div>
-        </div>
-      </article>
-      <article class="work work-wide reveal" data-cat="video">
-        <div class="work-body">
-          <span class="kicker">Brand Work · Rajni Garments</span>
-          <h3>Rajni Garments — Videos &amp; Catalogue</h3>
-          <p>I helped Rajni Garments digitally — nightwear catalogue, story images and videos. These two reels ran on their main account.</p>
-          <div class="reel-grid">
-            <div class="embed-wrap">
-              <div class="embed-card">
-                <video controls playsinline preload="metadata" poster="assets/image-04.jpg" src="assets/video-04.mp4" aria-label="Rajni Garments brand video — Reel 1, created by Areef"></video>
-              </div>
-              <a class="embed-link" href="https://www.instagram.com/reel/Dcc0NdXirL2/" target="_blank" rel="noopener">Watch on Instagram <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
-            </div>
-            <div class="embed-wrap">
-              <div class="embed-card">
-                <video controls playsinline preload="metadata" poster="assets/image-05.jpg" src="assets/video-05.mp4" aria-label="Rajni Garments brand video — Reel 2, created by Areef"></video>
-              </div>
-              <a class="embed-link" href="https://www.instagram.com/reel/DdCC_ryyk-e/" target="_blank" rel="noopener">Watch on Instagram <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
-            </div>
-          </div>
-          <div class="result">
-            <span class="pill">Nightwear catalogue</span>
-            <span class="pill">Story images &amp; videos</span>
           </div>
         </div>
       </article>
@@ -495,6 +484,49 @@
               <a class="ext" href="https://facebook.com/reel/1442025214560913/" target="_blank" rel="noopener">Watch this video on Facebook <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
             </div>
           </div>
+        </div>
+      </article>
+      <article class="work work-wide work-ironhills reveal" id="ironhills" data-cat="video design">
+        <img src="assets/image-12.webp" alt="Illustration of an open fantasy world design book showing a detailed map and a mountain castle" loading="lazy" />
+        <div class="work-body">
+          <span class="kicker">Current Work · Client Collaboration · With Travis Cook</span>
+          <h3>Ironhills / Veriland — Fantasy World &amp; 3D Model</h3>
+          <p>A fantasy world built with Travis Cook — 40 km region map delivered and approved, plus full 3D models of all five locations in one explorable world. Still in progress; try the live 3D model below.</p>
+          <div class="ih3d-wrap">
+            <div class="ih3d" id="ih3d" role="application" aria-label="Interactive 3D model of the Ironhills world — drag to orbit, scroll or pinch to zoom">
+              <span class="ih3d-badge"><span class="dot"></span> Live 3D — runs on this page</span>
+              <div class="ih3d-fallback" id="ih3dFallback">The interactive 3D model could not start in this browser — the screenshots below show the Ironhills world, and the full-size version is linked under them.</div>
+            </div>
+            <div class="ih3d-bar" role="group" aria-label="Ironhills 3D world controls">
+              <button type="button" class="ih3d-btn" data-view="overview" aria-pressed="true">Overview</button>
+              <button type="button" class="ih3d-btn" data-view="ironhelm" aria-pressed="false">Ironhelm</button>
+              <button type="button" class="ih3d-btn" data-view="forge" aria-pressed="false">The Great Forge</button>
+              <button type="button" class="ih3d-btn" data-view="forest" aria-pressed="false">Forest Belt</button>
+              <button type="button" class="ih3d-btn" data-view="cavetown" aria-pressed="false">Cavetown</button>
+              <button type="button" class="ih3d-btn" data-view="rustflow" aria-pressed="false">Rustflow</button>
+              <button type="button" class="ih3d-btn" id="ihFly" aria-pressed="false">Fly-through</button>
+              <button type="button" class="ih3d-btn" id="ihLabels" aria-pressed="true">Labels</button>
+              <button type="button" class="ih3d-btn" id="ihDusk" aria-pressed="false">Dusk</button>
+              <button type="button" class="ih3d-btn" id="ihSpin" aria-pressed="true">Auto-rotate</button>
+            </div>
+            <p class="ih3d-hint">Drag — orbit · Scroll / pinch — zoom · Right-drag — pan · Pick a location above to fly there</p>
+          </div>
+          <div class="shot-row">
+            <figure>
+              <img src="assets/image-13.jpg" alt="Screenshot of the Ironhills 3D world built by Areef — the Ironhelm city model with its labelled districts and the Great Forge, with the Forest Belt forest model in the foreground" loading="lazy" />
+              <figcaption>Ironhelm city model (10 districts, Great Forge) and the Forest Belt — inside the live 3D world</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/image-14.jpg" alt="Golden-hour view of the Ironhills 3D world — the Great Forge glowing across the 40 km region at sunset, with the Forest Belt in the foreground" loading="lazy" />
+              <figcaption>Golden-hour lighting across the 40 km region — the Forge glowing in the distance</figcaption>
+            </figure>
+          </div>
+          <div class="result">
+            <span class="pill">Client: Travis Cook</span>
+            <span class="pill">Status: <b>in progress</b></span>
+            <span class="pill"><b>5</b>&nbsp;locations in full 3D</span>
+          </div>
+          <a class="ext" href="https://muse.ai/s/ironhills-3d-world-xoc6xnvxtxanxkmw/6vyaiF6_m-39QAY0TW4tTMLWvr_t9bOw63Nzuln2giY" target="_blank" rel="noopener">Open the full-size 3D world in a new tab <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
         </div>
       </article>
       <article class="work work-jojo reveal" data-cat="video platform design">
@@ -557,49 +589,6 @@
             <span class="pill">Status: <b>live website</b></span>
           </div>
           <a class="ext" href="https://aarifjojo.github.io/JoJoClass/" target="_blank" rel="noopener">Visit JoJo Class live <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
-        </div>
-      </article>
-      <article class="work work-wide work-ironhills reveal" id="ironhills" data-cat="video design">
-        <img src="assets/image-12.webp" alt="Illustration of an open fantasy world design book showing a detailed map and a mountain castle" loading="lazy" />
-        <div class="work-body">
-          <span class="kicker">Current Work · Client Collaboration · With Travis Cook</span>
-          <h3>Ironhills / Veriland — Fantasy World &amp; 3D Model</h3>
-          <p>A fantasy world built with Travis Cook — 40 km region map delivered and approved, plus full 3D models of all five locations in one explorable world. Still in progress; try the live 3D model below.</p>
-          <div class="ih3d-wrap">
-            <div class="ih3d" id="ih3d" role="application" aria-label="Interactive 3D model of the Ironhills world — drag to orbit, scroll or pinch to zoom">
-              <span class="ih3d-badge"><span class="dot"></span> Live 3D — runs on this page</span>
-              <div class="ih3d-fallback" id="ih3dFallback">The interactive 3D model could not start in this browser — the screenshots below show the Ironhills world, and the full-size version is linked under them.</div>
-            </div>
-            <div class="ih3d-bar" role="group" aria-label="Ironhills 3D world controls">
-              <button type="button" class="ih3d-btn" data-view="overview" aria-pressed="true">Overview</button>
-              <button type="button" class="ih3d-btn" data-view="ironhelm" aria-pressed="false">Ironhelm</button>
-              <button type="button" class="ih3d-btn" data-view="forge" aria-pressed="false">The Great Forge</button>
-              <button type="button" class="ih3d-btn" data-view="forest" aria-pressed="false">Forest Belt</button>
-              <button type="button" class="ih3d-btn" data-view="cavetown" aria-pressed="false">Cavetown</button>
-              <button type="button" class="ih3d-btn" data-view="rustflow" aria-pressed="false">Rustflow</button>
-              <button type="button" class="ih3d-btn" id="ihFly" aria-pressed="false">Fly-through</button>
-              <button type="button" class="ih3d-btn" id="ihLabels" aria-pressed="true">Labels</button>
-              <button type="button" class="ih3d-btn" id="ihDusk" aria-pressed="false">Dusk</button>
-              <button type="button" class="ih3d-btn" id="ihSpin" aria-pressed="true">Auto-rotate</button>
-            </div>
-            <p class="ih3d-hint">Drag — orbit · Scroll / pinch — zoom · Right-drag — pan · Pick a location above to fly there</p>
-          </div>
-          <div class="shot-row">
-            <figure>
-              <img src="assets/image-13.jpg" alt="Screenshot of the Ironhills 3D world built by Areef — the Ironhelm city model with its labelled districts and the Great Forge, with the Forest Belt forest model in the foreground" loading="lazy" />
-              <figcaption>Ironhelm city model (10 districts, Great Forge) and the Forest Belt — inside the live 3D world</figcaption>
-            </figure>
-            <figure>
-              <img src="assets/image-14.jpg" alt="Golden-hour view of the Ironhills 3D world — the Great Forge glowing across the 40 km region at sunset, with the Forest Belt in the foreground" loading="lazy" />
-              <figcaption>Golden-hour lighting across the 40 km region — the Forge glowing in the distance</figcaption>
-            </figure>
-          </div>
-          <div class="result">
-            <span class="pill">Client: Travis Cook</span>
-            <span class="pill">Status: <b>in progress</b></span>
-            <span class="pill"><b>5</b>&nbsp;locations in full 3D</span>
-          </div>
-          <a class="ext" href="https://muse.ai/s/ironhills-3d-world-xoc6xnvxtxanxkmw/6vyaiF6_m-39QAY0TW4tTMLWvr_t9bOw63Nzuln2giY" target="_blank" rel="noopener">Open the full-size 3D world in a new tab <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
         </div>
       </article>
       <article class="work reveal" data-cat="design">
