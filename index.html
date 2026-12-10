@@ -143,12 +143,8 @@
   @media (prefers-color-scheme: dark){ .pill b{color:var(--gold-bright)} }
   .work a.ext{font-weight:800; text-decoration:none; display:inline-flex; align-items:center; gap:6px; margin-top:4px}
   .work a.ext svg{width:16px; height:16px}
-  .more-work{margin-top:20px; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:8px 22px}
-  .more-work li{padding:13px 0; border-bottom:1px solid var(--line); list-style:none; display:flex; justify-content:space-between; gap:14px; flex-wrap:wrap}
-  .more-work li:last-child{border-bottom:none}
-  .more-work ul{margin:0; padding:0}
-  .more-work b{font-weight:800}
-  .more-work span{color:var(--muted); font-size:.93rem}
+  /* a half-width card left alone at the end of a filtered view takes the full row */
+  .work-span{grid-column:1 / -1}
 
   /* rajni reel players — native video, plays right on this page */
   .work-wide{grid-column:1 / -1}
@@ -333,6 +329,10 @@
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.3.8-1.7 1.6-2.4 1.6-.6.1-1.4.2-4.7-1-4-1.6-6.5-5.7-6.7-6-.2-.3-1.6-2.1-1.6-4s.9-2.8 1.3-3.2c.4-.4.8-.5 1-.5h.8c.3 0 .6-.1.9.7l1.3 3.1c.1.3.1.6-.1.9l-.6.9-.6.7c-.2.2-.4.4-.2.8.2.4 1 1.6 2.1 2.6 1.4 1.3 2.6 1.7 3 1.8.4.2.6.1.8-.1l1-1.2c.3-.3.5-.3.9-.2l3 1.4c.4.2.7.3.8.5 0 .1 0 .7-.2 1.3Z"/></svg>
           WhatsApp Me
         </a>
+        <a class="btn btn-gold" href="assets/Areef-Resume.pdf" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download Resume (PDF)
+        </a>
         <a class="btn btn-ghost" href="#work">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3" fill="currentColor" stroke="none"/></svg>
           See My Work
@@ -366,19 +366,62 @@
 </div>
 
 <main>
+<!-- ================= SERVICES ================= -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="gold-rule"></div>
+      <h2>What I Can Create</h2>
+      <p>Video and design work for brands, apps and creators on Instagram, YouTube and WhatsApp — produced with AI video tools and finished by hand, so one idea can become a full set of ready-to-post content in days, not weeks.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 8-6 4 6 4V8Z"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg></div>
+        <h3>AI Video Creation</h3>
+        <p>Complete AI-generated videos from a brief or script — scenes, characters and motion generated with AI tools, then edited with music, captions and sound so the final video is ready to publish.</p>
+      </article>
+      <article class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6L18.5 9l-4.6 1.4L12 15l-1.9-4.6L5.5 9l4.6-1.4L12 3Z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8.8-2Z"/></svg></div>
+        <h3>AI Presenter Videos</h3>
+        <p>Talking-presenter videos with an AI host — scripts and hooks written by me, presenter generated with AI tools, and finished with captions and on-screen text, like my English With Maya’s Family series.</p>
+      </article>
+      <article class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M12 18h.01"/></svg></div>
+        <h3>Reels &amp; Shorts</h3>
+        <p>Vertical reels and shorts with a hook in the first 2 seconds — trending audio, bold on-screen text and a clear call-to-action, formatted for Instagram, YouTube and TikTok.</p>
+      </article>
+      <article class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/><path d="M10 10h.01M14 10h.01"/></svg></div>
+        <h3>Commercial Ad Films</h3>
+        <p>Short ad films for products and launches — concept, AI generation, animation, voiceover and final edit, like the Begin Again and Christmas book ads in my portfolio below.</p>
+      </article>
+      <article class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3>UGC &amp; Brand Videos</h3>
+        <p>UGC-style product demos, reviews and talking-head clips for apps and brands — scripted, created and edited end to end, in the natural style that performs on social media.</p>
+      </article>
+      <article class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 18-7-4 14-6-4-3 5v-6L3 11Z"/></svg></div>
+        <h3>Social Media Creatives &amp; Design</h3>
+        <p>Scroll-stopping posters, carousels, catalogues, story images and video ads for Meta and YouTube — plus Hindi and English scripts and voiceovers for the audience you want to reach.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
 <!-- ================= PORTFOLIO ================= -->
 <section id="work">
   <div class="wrap">
     <div class="sec-head reveal">
       <div class="gold-rule"></div>
-      <h2>Portfolio — Video Creation Work</h2>
+      <h2>Featured Portfolio</h2>
       <p>My video work first — ad films, brand videos, AI presenter series and UGC — plus my current work: JoJo’s Blocks, my main site, and the Ironhills 3D world built with Travis Cook.</p>
     </div>
     <div class="filters" role="group" aria-label="Filter portfolio">
       <button class="fbtn" type="button" data-filter="all" aria-pressed="false">All Work</button>
-      <button class="fbtn" type="button" data-filter="video" aria-pressed="true">AI Video</button>
+      <button class="fbtn" type="button" data-filter="video" aria-pressed="true">AI Video &amp; UGC</button>
+      <button class="fbtn" type="button" data-filter="web3d" aria-pressed="false">Web, Tools &amp; 3D</button>
       <button class="fbtn" type="button" data-filter="design" aria-pressed="false">Design</button>
-      <button class="fbtn" type="button" data-filter="platform" aria-pressed="false">Platforms &amp; Content</button>
     </div>
     <div class="work-grid">
       <article class="work work-wide reveal" data-cat="video">
@@ -414,7 +457,7 @@
           <div class="reel-grid reel-grid-3">
             <div class="embed-wrap">
               <div class="embed-card">
-                <video controls playsinline preload="metadata" src="assets/video-01.mp4" aria-label="Begin Again, Again — 25-second AI commercial created by Areef"></video>
+                <video controls playsinline preload="metadata" poster="assets/begin-again-25s-poster.jpg" src="assets/video-01.mp4" aria-label="Begin Again, Again — 25-second AI commercial created by Areef"></video>
               </div>
               <div class="embed-cap">Begin Again, Again — 25s AI Commercial</div>
             </div>
@@ -487,13 +530,13 @@
           </div>
         </div>
       </article>
-      <article class="work work-wide work-ironhills reveal" id="ironhills" data-cat="video design">
+      <article class="work work-wide work-ironhills reveal" id="ironhills" data-cat="web3d">
         <div class="work-body">
           <span class="kicker">Current Work · Client Collaboration · With Travis Cook</span>
           <h3>Ironhills / Veriland — Fantasy World &amp; 3D Model</h3>
           <p>Veriland is a D&amp;D-style fantasy world created by Travis Cook — and I’m designing the whole world for him: a 40 km region map and full 3D models of all its locations — Ironhelm, the Great Forge, the Forest Belt, Cavetown, Rustflow and the North Ridge — in one explorable world. Still in progress; try the live 3D model below.</p>
           <div class="ih3d-wrap">
-            <div class="ih3d" id="ih3d" role="application" aria-label="Interactive 3D model of the Ironhills world — drag to orbit, scroll or pinch to zoom">
+            <div class="ih3d" id="ih3d" role="application" aria-label="Interactive 3D model of the Ironhills world — drag to orbit, pinch or use the zoom buttons to zoom">
               <span class="ih3d-badge"><span class="dot"></span> Live 3D — runs on this page</span>
               <div class="ih3d-fallback" id="ih3dFallback">The interactive 3D model could not start in this browser — the screenshots below show the Ironhills world, and the full-size version is linked under them.</div>
             </div>
@@ -508,8 +551,10 @@
               <button type="button" class="ih3d-btn" id="ihLabels" aria-pressed="true">Labels</button>
               <button type="button" class="ih3d-btn" id="ihDusk" aria-pressed="false">Dusk</button>
               <button type="button" class="ih3d-btn" id="ihSpin" aria-pressed="true">Auto-rotate</button>
+              <button type="button" class="ih3d-btn" id="ihZoomOut" aria-label="Zoom the 3D view out">Zoom −</button>
+              <button type="button" class="ih3d-btn" id="ihZoomIn" aria-label="Zoom the 3D view in">Zoom +</button>
             </div>
-            <p class="ih3d-hint">Drag — orbit · Scroll / pinch — zoom · Right-drag — pan · Pick a location above to fly there</p>
+            <p class="ih3d-hint">Drag — orbit · Pinch or Zoom buttons — zoom · Right-drag — pan · Pick a location above to fly there</p>
           </div>
           <div class="shot-row">
             <figure>
@@ -529,7 +574,7 @@
           <a class="ext" href="https://muse.ai/s/ironhills-3d-world-xoc6xnvxtxanxkmw/6vyaiF6_m-39QAY0TW4tTMLWvr_t9bOw63Nzuln2giY" target="_blank" rel="noopener">Open the full-size 3D world in a new tab <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
         </div>
       </article>
-      <article class="work work-jojo reveal" data-cat="video platform design">
+      <article class="work work-jojo reveal" data-cat="web3d">
         <img src="assets/image-07.jpg" alt="JoJo's Blocks Pinterest cover — the brand banner with the Begin Again, Again 2027 Reset Kit and the My First ABC Book, Animal Explorer, Community Helpers and Space Adventure book covers" loading="lazy" />
         <div class="work-body">
           <span class="kicker">Current Work · My Main Site</span>
@@ -542,7 +587,7 @@
           <a class="ext" href="https://jojosblocks.online" target="_blank" rel="noopener">Visit my main site — jojosblocks.online <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
         </div>
       </article>
-      <article class="work work-yellow work-always reveal" data-cat="platform design">
+      <article class="work work-yellow reveal" data-cat="web3d">
         <img src="assets/image-08.jpg" alt="Screenshot of the Yellow Vibes website homepage — 'Glow in your yellow era', luxury Korean beauty wrapped in butter yellow, with Discover Glow and View Collections buttons" loading="lazy" />
         <div class="work-body">
           <span class="kicker">Website for Customers · Live Example</span>
@@ -554,7 +599,7 @@
           <a class="ext" href="https://jojoblock.github.io/Yellow-Vibes/" target="_blank" rel="noopener">Visit Yellow Vibes live <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
         </div>
       </article>
-      <article class="work work-games work-always reveal" data-cat="platform design">
+      <article class="work work-games reveal" data-cat="web3d">
         <img src="assets/image-09.jpg" alt="Screenshot of the JoJo Games homepage — 'Welcome to JoJo Games!' with five game cards: Animal Guess Game, Memory Match, Flappy Bird, Tic-Tac-Toe Online and Click the Box" loading="lazy" />
         <div class="work-body">
           <span class="kicker">My Website · Browser Games · Live</span>
@@ -567,7 +612,7 @@
           <a class="ext" href="https://aarifjojo.github.io/JoJo-Games/" target="_blank" rel="noopener">Play JoJo Games live <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
         </div>
       </article>
-      <article class="work work-pinterest work-always reveal" data-cat="platform design">
+      <article class="work work-pinterest reveal" data-cat="web3d">
         <img src="assets/image-10.jpg" alt="Screenshot of the Pinterest Video Downloader homepage — red Pinterest heading, 'Download any Pinterest video with just one click', a URL paste box with a red Download button and How to Download steps" loading="lazy" />
         <div class="work-body">
           <span class="kicker">My Website · Free Tool · Live</span>
@@ -579,7 +624,7 @@
           <a class="ext" href="https://aarifjojo.github.io/pinterest-video-downloader/" target="_blank" rel="noopener">Use Pinterest Video Downloader live <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
         </div>
       </article>
-      <article class="work work-class work-always reveal" data-cat="platform design">
+      <article class="work work-class reveal" data-cat="web3d">
         <img src="assets/image-11.jpg" alt="Screenshot of the JoJo Class homepage — blue header with JoJo Class name and menu, 'Welcome to JoJo Class' heading and a course search box on a blue-purple gradient" loading="lazy" />
         <div class="work-body">
           <span class="kicker">My Website · Education Platform · Live</span>
@@ -614,66 +659,6 @@
             <span class="pill">Done entirely through AI</span>
           </div>
         </div>
-      </article>
-    </div>
-    <div class="more-work reveal">
-      <ul>
-        <li><b>JoJo’s Blocks — My Main Site (Current Work)</b><span>My creative publishing platform at jojosblocks.online — website, store, blog and 60+ free resources, all by me.</span></li>
-        <li><b>Yellow Vibes — Website for Customers</b><span>Live Korean beauty storefront I built — an example of the website I can build for customers and brands.</span></li>
-        <li><b>JoJo Games — Free Browser Games</b><span>Live games hub I built — Animal Guess, Memory Match, Flappy Bird, Tic-Tac-Toe and Click the Box, free to play in the browser.</span></li>
-        <li><b>Pinterest Video Downloader — Free Tool</b><span>Live free tool I built — paste a Pinterest video URL and download the MP4 in one click.</span></li>
-        <li><b>JoJo Class — Education Platform</b><span>Live educational platform I built — Class 6–10 subjects, coding courses, games and question papers.</span></li>
-        <li><b>Repz App — UGC Videos (Current)</b><span>UGC videos for the Repz fitness app — scripts, filming, edits and captions.</span></li>
-        <li><b>English With Maya’s Family — Facebook Page</b><span>My AI presenter page — 2,760 followers, 203K views in the last 90 days.</span></li>
-        <li><b>Ironhills / Veriland — With Travis Cook (Current)</b><span>Fantasy world and full 3D model of five locations — in progress.</span></li>
-        <li><b>AI Prompts Blog Series</b><span>30 published articles on AI prompt structure, with tested before/after results.</span></li>
-        <li><b>Pinterest Marketing for International Clients</b><span>2023–2025: design and Pinterest promotion for overseas clients.</span></li>
-        <li><b>2027 New-Year Reset Kit</b><span>52-page digital workbook designed end to end.</span></li>
-        <li><b>D&amp;D Visuals for Luke — 2024</b><span>AI-generated D&amp;D visuals — CAD $200 every two weeks.</span></li>
-        <li><b>Crypto Team Avatars — Telegram, 2024</b><span>AI-generated team avatars in one consistent style.</span></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- ================= SERVICES ================= -->
-<section id="services">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="gold-rule"></div>
-      <h2>What I Can Create</h2>
-      <p>Video and design work for brands, apps and creators on Instagram, YouTube and WhatsApp — produced with AI video tools and finished by hand, so one idea can become a full set of ready-to-post content in days, not weeks.</p>
-    </div>
-    <div class="svc-grid">
-      <article class="svc reveal">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 8-6 4 6 4V8Z"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg></div>
-        <h3>AI Video Creation</h3>
-        <p>Complete AI-generated videos from a brief or script — scenes, characters and motion generated with AI tools, then edited with music, captions and sound so the final video is ready to publish.</p>
-      </article>
-      <article class="svc reveal">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6L18.5 9l-4.6 1.4L12 15l-1.9-4.6L5.5 9l4.6-1.4L12 3Z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8.8-2Z"/></svg></div>
-        <h3>AI Presenter Videos</h3>
-        <p>Talking-presenter videos with an AI host — scripts and hooks written by me, presenter generated with AI tools, and finished with captions and on-screen text, like my English With Maya’s Family series.</p>
-      </article>
-      <article class="svc reveal">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M12 18h.01"/></svg></div>
-        <h3>Reels &amp; Shorts</h3>
-        <p>Vertical reels and shorts with a hook in the first 2 seconds — trending audio, bold on-screen text and a clear call-to-action, formatted for Instagram, YouTube and TikTok.</p>
-      </article>
-      <article class="svc reveal">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/><path d="M10 10h.01M14 10h.01"/></svg></div>
-        <h3>Commercial Ad Films</h3>
-        <p>Short ad films for products and launches — concept, AI generation, animation, voiceover and final edit, like the Begin Again and Christmas book ads in my portfolio below.</p>
-      </article>
-      <article class="svc reveal">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></div>
-        <h3>UGC &amp; Brand Videos</h3>
-        <p>UGC-style product demos, reviews and talking-head clips for apps and brands — scripted, created and edited end to end, in the natural style that performs on social media.</p>
-      </article>
-      <article class="svc reveal">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 18-7-4 14-6-4-3 5v-6L3 11Z"/></svg></div>
-        <h3>Social Media Creatives &amp; Design</h3>
-        <p>Scroll-stopping posters, carousels, catalogues, story images and video ads for Meta and YouTube — plus Hindi and English scripts and voiceovers for the audience you want to reach.</p>
       </article>
     </div>
   </div>
@@ -717,7 +702,7 @@
           <ul>
             <li>Create and publish an ongoing series of short learning videos with an AI presenter — scripts, hooks, captions and vertical video editing.</li>
             <li>Run the whole page myself: lesson planning, scripts, AI presenter and character generation, thumbnails and publishing.</li>
-            <li>Grew the page with one consistent format posted daily: 97 videos in the last 90 days, 203K views and 2,819 new followers in that period; top videos “Borrow vs Lend” (79,239 views) and “ON AND OFF” (51,614 views).</li>
+            <li>Grew the page with one consistent format posted daily: 97 videos in the last 90 days, 203K views; top videos “Borrow vs Lend” (79,239 views) and “ON AND OFF” (51,614 views).</li>
           </ul>
         </div>
         <div class="job">
@@ -731,12 +716,20 @@
           </ul>
         </div>
         <div class="job">
-          <span class="when">2023 — 2025</span>
-          <h4>Freelance Pinterest Marketer &amp; Digital Designer</h4>
-          <div class="org">Self-Employed · Remote · International Clients</div>
+          <span class="when">JAN 2026 — AUG 2026</span>
+          <h4>Photography &amp; Digital Media Trainee</h4>
+          <div class="org">Digital Studio · Jalore, Rajasthan</div>
           <ul>
-            <li>Created graphic designs and fantasy gaming visuals for international clients — world maps, characters and scenes.</li>
-            <li>Managed Pinterest accounts, boards and pins; wrote titles, descriptions and content calendars.</li>
+            <li>Assisted with photography and videography for weddings and events; photo editing and image enhancement.</li>
+            <li>Learned the full studio workflow: shooting, editing, file handling and client delivery.</li>
+          </ul>
+        </div>
+        <div class="job">
+          <span class="when">2024 — 2025</span>
+          <h4>Social Media Handler — Studio Shodowe</h4>
+          <div class="org">Remote</div>
+          <ul>
+            <li>Managed social media content and posting; supported content planning and audience engagement.</li>
           </ul>
         </div>
         <div class="job">
@@ -759,20 +752,12 @@
           </ul>
         </div>
         <div class="job">
-          <span class="when">JAN 2026 — AUG 2026</span>
-          <h4>Photography &amp; Digital Media Trainee</h4>
-          <div class="org">Digital Studio · Jalore, Rajasthan</div>
+          <span class="when">2023 — 2025</span>
+          <h4>Freelance Pinterest Marketer &amp; Digital Designer</h4>
+          <div class="org">Self-Employed · Remote · International Clients</div>
           <ul>
-            <li>Assisted with photography and videography for weddings and events; photo editing and image enhancement.</li>
-            <li>Learned the full studio workflow: shooting, editing, file handling and client delivery.</li>
-          </ul>
-        </div>
-        <div class="job">
-          <span class="when">2024 — 2025</span>
-          <h4>Social Media Handler — Studio Shodowe</h4>
-          <div class="org">Remote</div>
-          <ul>
-            <li>Managed social media content and posting; supported content planning and audience engagement.</li>
+            <li>Created graphic designs and fantasy gaming visuals for international clients — world maps, characters and scenes.</li>
+            <li>Managed Pinterest accounts, boards and pins; wrote titles, descriptions and content calendars.</li>
           </ul>
         </div>
         <div class="job">
@@ -891,19 +876,25 @@
 
 <script>
 (function(){
-  // Portfolio filter — opens on AI Video, since this portfolio leads with video creation work.
-  // The Travis Cook / Ironhills card and the JoJo's Blocks card (my main site, whose ad films
-  // lead this portfolio) are tagged "video design" / "video platform design" on purpose, so both
-  // current-work projects are visible in this default view instead of hidden behind a filter click.
-  // The Yellow Vibes card is the customer-facing website example — it carries .work-always, so it
-  // stays visible in every view, listed after the video work, instead of hiding behind a filter.
+  // Portfolio tabs — the page opens on AI Video & UGC, since this portfolio leads with
+  // video creation work. Each card belongs to exactly one tab (its data-cat), so a tab
+  // shows only its own cards; "all" shows every card in page order.
   var btns = document.querySelectorAll('.fbtn');
   var cards = document.querySelectorAll('.work');
   function applyFilter(f){
+    var halfVisible = [];
     cards.forEach(function(c){
       var cats = (c.getAttribute('data-cat')||'').split(' ');
-      c.style.display = (f==='all' || cats.indexOf(f)>-1 || c.classList.contains('work-always')) ? '' : 'none';
+      var show = (f==='all' || cats.indexOf(f)>-1);
+      c.style.display = show ? '' : 'none';
+      c.classList.remove('work-span');
+      if(show && !c.classList.contains('work-wide')) halfVisible.push(c);
     });
+    // an odd count of half-width cards would strand the last one beside an
+    // empty cell — let it take the full row so the grid stays balanced
+    if(halfVisible.length % 2 === 1){
+      halfVisible[halfVisible.length-1].classList.add('work-span');
+    }
     // let the embedded 3D viewer re-measure now that card visibility changed
     setTimeout(function(){ window.dispatchEvent(new Event('resize')); }, 60);
   }
@@ -1310,6 +1301,11 @@
     controls.minDistance = 16; controls.maxDistance = 560;
     controls.target.set(0, 6, 10);
     controls.autoRotate = !reduced; controls.autoRotateSpeed = 0.55;
+    // The mouse wheel belongs to the page, not the model: stop wheel events in
+    // the capture phase, before OrbitControls (listening on the canvas) can see
+    // them and hijack the scroll. Zoom still works via pinch and the Zoom
+    // buttons; the page itself scrolls normally over the viewer.
+    mount.addEventListener('wheel', function(e){ e.stopPropagation(); }, true);
   }
 
   // ---------- camera flights ----------
@@ -1366,6 +1362,21 @@
     setPressed(labelsBtn, on); labelGroup.visible = on;
   });
   if(spinBtn){ setPressed(spinBtn, spinOn); spinBtn.addEventListener('click', function(){ stopFly(); setSpin(!spinOn); }); }
+  // Zoom buttons — the mouse-wheel no longer zooms (it scrolls the page), so
+  // mouse users zoom here; touch users can still pinch.
+  var zoomInBtn = document.getElementById('ihZoomIn');
+  var zoomOutBtn = document.getElementById('ihZoomOut');
+  function ihZoom(factor){
+    if(!controls) return;
+    stopFly(); flight = null;
+    var off = camera.position.clone().sub(controls.target);
+    var len = Math.max(controls.minDistance, Math.min(controls.maxDistance, off.length() * factor));
+    off.setLength(len);
+    camera.position.copy(controls.target).add(off);
+    controls.update();
+  }
+  if(zoomInBtn) zoomInBtn.addEventListener('click', function(){ ihZoom(0.78); });
+  if(zoomOutBtn) zoomOutBtn.addEventListener('click', function(){ ihZoom(1.28); });
   function applyMode(){
     var m = dusk ? DUSK : DAY;
     scene.background.copy(m.sky);
@@ -1378,7 +1389,12 @@
   if(duskBtn) duskBtn.addEventListener('click', function(){
     dusk = !dusk; setPressed(duskBtn, dusk); applyMode();
   });
-  if(controls) controls.addEventListener('start', function(){ flight = null; });
+  if(controls) controls.addEventListener('start', function(){
+    // the moment the user grabs the model, auto-rotate lets go — otherwise the
+    // camera keeps drifting after a drag and can wander off into empty sky
+    flight = null;
+    if(spinOn) setSpin(false);
+  });
   renderer.domElement.addEventListener('pointerdown', function(){ if(flying) stopFly(); });
 
   // ---------- sizing / visibility ----------
